@@ -1,0 +1,23 @@
+{
+  "name": "playwright_software_testing_assignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "ar01": "playwright test tests/AR-01",
+    "ar02": "playwright test tests/AR-02",
+    "ar03": "playwright test tests/AR-03",
+    "ar04": "playwright test tests/AR-04",
+    "ar05": "playwright test tests/AR-05",
+    "ar06": "playwright test tests/AR-06",
+    "ar07": "playwright test tests/AR-07",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}

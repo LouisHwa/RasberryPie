@@ -1,0 +1,228 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/_explore/explore-views.spec.ts"
+    ],
+    "configFile": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\playwright.config.ts",
+    "rootDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/User/Projects/playwright_software_testing_assignment/reports/_explore/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\_explore\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "snapshotDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "chrome",
+          "video": "on",
+          "screenshot": "on",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/_explore/html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/_explore/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "_explore\\explore-views.spec.ts",
+      "file": "_explore/explore-views.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "explore the four views",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13567,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "iframes: (top) > d3f6722873c954f_0 > innerFrame > userHtmlFrame\n"
+                    },
+                    {
+                      "text": "header: BanjirWatch Build BW-0.9.3-RC1 | Staging\nSungai Kelana River Basin flood early-warning platform. Simulated time: 08:00\n"
+                    },
+                    {
+                      "text": "--- Subscriber app ---\nh2  \"Subscriber app\"\nlabel  \"Mobile number\"\ninput   #ph data={} type=text value=\"\" placeholder=\"e.g. 012-3456789\"\nlabel  \"Language\"\nselect  #lg data={} options=English ; Bahasa Malaysia ; Mandarin ; Tamil ; Temuan ; Jah Hut\nlabel  \"Channel\"\nselect  #ch data={} options=Push notification ; SMS ; Voice call\nbutton  \"Register\"\nbutton  \"Unsubscribe\"\nlabel  \"Add a location to watch\"\nselect  #la data={} options=Hulu Kelana (rural) ; Kelana Town ; Taman Sri Kelana ; Bukit Orang Asli Settlement ; Kelana Delta Farmland ; Industrial Park ; Student Hostel Zone ; Riverside Heights\nbutton  \"Add location\"\nh2  \"My alerts\"\nh2  \"Flood map\"\n"
+                    },
+                    {
+                      "text": "--- Sensors ---\nh2  \"Sensor simulator\"\nlabel  \"Station and area\"\nselect  #sa data={} options=KLN-001 | Hulu Kelana (rural) ; KLN-002 | Kelana Town ; KLN-003 | Taman Sri Kelana ; KLN-004 | Bukit Orang Asli Settlement ; KLN-005 | Kelana Delta Farmland ; KLN-006 | Industrial Park ; KLN-007 | Student Hostel Zone ; KLN-008 | Riverside Heights\nlabel  \"River level (m)\"\ninput   #sr data={} type=number value=\"2.5\" placeholder=\"\"\nlabel  \"Rainfall (mm/h)\"\ninput   #sm data={} type=number value=\"10\" placeholder=\"\"\nlabel  \"Rise rate (m/h)\"\ninput   #sv data={} type=number value=\"0\" placeholder=\"\"\nlabel  \"24 h forecast (mm)\"\ninput   #sf data={} type=number value=\"40\" placeholder=\"\"\nlabel  \"Sensor working\"\ninput   #so data={} type=checkbox value=\"on\" placeholder=\"\"\nbutton  \"Send reading\"\nbutton  \"Random reading\"\n"
+                    },
+                    {
+                      "text": "--- SDMU dashboard ---\nh2  \"SDMU officer dashboard\"\nbutton  \"Advance clock 10 minutes\"\nbutton  \"Clear all alerts\"\nh2  \"Danger alerts awaiting approval\"\nh2  \"Issued alerts\"\nh2  \"Volunteer reports\"\nh2  \"Audit log\"\n"
+                    },
+                    {
+                      "text": "--- Volunteer ---\nh2  \"Volunteer flood report\"\nlabel  \"Area\"\nselect  #va data={} options=(select area) ; Hulu Kelana (rural) ; Kelana Town ; Taman Sri Kelana ; Bukit Orang Asli Settlement ; Kelana Delta Farmland ; Industrial Park ; Student Hostel Zone ; Riverside Heights\nlabel  \"Water depth\"\nselect  #vd data={} options=Ankle ; Knee ; Waist ; Above waist\nlabel  \"Attach photo (simulated, with device metadata)\"\ninput   #vp data={} type=checkbox value=\"on\" placeholder=\"\"\nlabel  \"Description\"\ntextarea   #vt data={} type=textarea value=\"\" placeholder=\"\"\nbutton  \"Submit report\"\n"
+                    },
+                    {
+                      "text": "reading river=1.0 rain=5 working=true clock 08:00 -> 08:01 response: Computed level: NORMAL for Kelana Delta Farmland\n"
+                    },
+                    {
+                      "text": "reading river=1.0 rain=35 working=true clock 08:01 -> 08:02 response: Computed level: WATCH for Kelana Delta Farmland\n"
+                    },
+                    {
+                      "text": "reading river=1.0 rain=400 working=true clock 08:02 -> 08:03 response: Rejected: reading outside physical range.\n"
+                    },
+                    {
+                      "text": "reading river=1.0 rain=5 working=false clock 08:03 -> 08:04 response: Station faulty. Area status: NO DATA.\n"
+                    },
+                    {
+                      "text": "reading river=1.0 rain=90 working=true clock 08:04 -> 08:05 response: Computed level: DANGER for Kelana Delta Farmland\n"
+                    },
+                    {
+                      "text": "--- dashboard after readings --- clock 08:05\npending: DANGER 08:05 | stations confirming: 1\nArea\nHulu Kelana (rural)\nKelana Town\nTaman Sri Kelana\nBukit Orang Asli Settlement\nKelana Delta Farmland\nIndustrial Park\nStudent Hostel Zone\nRiverside Heights\nMessage text (optional)\nApproveReject\nissued: WATCH Kelana Delta Farmland | 08:02 | auto\naudit: 08:05 Danger draft created for Kelana Delta Farmland\n08:04 NO_DATA Kelana Delta Farmland\n08:03 Rejected reading, Kelana Delta Farmland\n08:02 Alert issued: WATCH for Kelana Delta Farmland (auto)\n"
+                    },
+                    {
+                      "text": "--- SDMU dashboard with a pending Danger ---\nh2  \"SDMU officer dashboard\"\nbutton  \"Advance clock 10 minutes\"\nbutton  \"Clear all alerts\"\nh2  \"Danger alerts awaiting approval\"\nlabel  \"Area\"\nselect  # data={\"ea\":\"2\"} options=Hulu Kelana (rural) ; Kelana Town ; Taman Sri Kelana ; Bukit Orang Asli Settlement ; Kelana Delta Farmland ; Industrial Park ; Student Hostel Zone ; Riverside Heights\nlabel  \"Message text (optional)\"\ninput   # data={\"em\":\"2\"} type=text value=\"\" placeholder=\"\"\nbutton  \"Approve\"\nbutton  \"Reject\"\nh2  \"Issued alerts\"\nh2  \"Volunteer reports\"\nh2  \"Audit log\"\n"
+                    },
+                    {
+                      "text": "--- dashboard after Advance clock 10 minutes --- clock 08:15\npending: None.\nissued: DANGER Kelana Delta Farmland | 08:15 | auto-release after timeout\nWATCH Kelana Delta Farmland | 08:02 | auto\naudit: 08:15 Alert issued: DANGER for Kelana Delta Farmland (auto-release after timeout)\n08:05 Danger draft created for Kelana Delta Farmland\n08:04 NO_DATA Kelana Delta Farmland\n08:03 Rejected reading, Kelana Delta Farmland\n08:02 Alert issued: WATCH for Kelana Delta Farmland (auto)\n"
+                    },
+                    {
+                      "text": "--- dashboard after Clear all alerts --- clock 08:15\npending: None.\nissued: None.\naudit: 08:15 All alerts cleared\n08:15 Alert issued: DANGER for Kelana Delta Farmland (auto-release after timeout)\n08:05 Danger draft created for Kelana Delta Farmland\n08:04 NO_DATA Kelana Delta Farmland\n08:03 Rejected reading, Kelana Delta Farmland\n08:02 Alert issued: WATCH for Kelana Delta Farmland (auto)\n"
+                    },
+                    {
+                      "text": "--- dashboard after page reload --- clock 08:00\npending: None.\nissued: None.\naudit: \n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-12T17:29:18.437Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\_explore\\test-results\\_explore-explore-views-explore-the-four-views\\test-finished-1.png"
+                    },
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\_explore\\test-results\\_explore-explore-views-explore-the-four-views\\video.webm"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "90f1bfa9c260737e3088-5035cfeadd4e65f6f1dc",
+          "file": "_explore/explore-views.spec.ts",
+          "line": 18,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-12T17:29:17.419Z",
+    "duration": 15828.009000000002,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

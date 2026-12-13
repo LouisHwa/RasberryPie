@@ -1,0 +1,230 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/AR-01/TC-01-008.spec.ts",
+      "-g",
+      "TC-01-008 #1 "
+    ],
+    "configFile": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\playwright.config.ts",
+    "rootDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/User/Projects/playwright_software_testing_assignment/reports/_selector-check/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\_selector-check\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "snapshotDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "chrome",
+          "video": "on",
+          "screenshot": "on",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/_selector-check/html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/_selector-check/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "AR-01\\TC-01-008.spec.ts",
+      "file": "AR-01/TC-01-008.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-01-008 Verify a rise rate above 0.5 m/h raises the alert level by one, including the level 0 and Danger cases, and the 0.4 m/h rule in the interim areas (CR-09-B)",
+          "file": "AR-01/TC-01-008.spec.ts",
+          "line": 21,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-01-008 #1 Watch with rise 0.3 m/h stays Watch",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-002 Kelana Town: river 3.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WATCH for Kelana Town"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:02 KLN-002 Kelana Town: river 3.5 m, rain 10 mm/h, rise 0.3 m/h, forecast 40 mm, working true => Computed level: WATCH for Kelana Town"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [None.]; issued [WATCH Kelana Town | 08:02 | auto / WATCH Kelana Town | 08:01 | auto]; audit [08:02 Alert issued: WATCH for Kelana Town (auto) / 08:01 Alert issued: WATCH for Kelana Town (auto) / 08:00 All alerts cleared]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4649,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "KLN-002 Kelana Town: Watch then rise 0.3 m/h",
+                          "duration": 1750
+                        }
+                      ],
+                      "startTime": "2026-12-12T17:33:15.683Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-002 Kelana Town: river 3.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WATCH for Kelana Town"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:02 KLN-002 Kelana Town: river 3.5 m, rain 10 mm/h, rise 0.3 m/h, forecast 40 mm, working true => Computed level: WATCH for Kelana Town"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [None.]; issued [WATCH Kelana Town | 08:02 | auto / WATCH Kelana Town | 08:01 | auto]; audit [08:02 Alert issued: WATCH for Kelana Town (auto) / 08:01 Alert issued: WATCH for Kelana Town (auto) / 08:00 All alerts cleared]"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\_selector-check\\test-results\\AR-01-TC-01-008-TC-01-008--4815f-th-rise-0-3-m-h-stays-Watch\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\_selector-check\\test-results\\AR-01-TC-01-008-TC-01-008--4815f-th-rise-0-3-m-h-stays-Watch\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cf912a4d4d14047beeb9-fba1f8d71069b2ac2dbc",
+              "file": "AR-01/TC-01-008.spec.ts",
+              "line": 23,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-12T17:33:15.000Z",
+    "duration": 6302.05,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
