@@ -1,0 +1,2162 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/AR-02"
+    ],
+    "configFile": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\playwright.config.ts",
+    "rootDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/User/Projects/playwright_software_testing_assignment/reports/2026-12-14_20-08-01_AR-02/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "snapshotDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "chrome",
+          "video": "on",
+          "screenshot": "on",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/2026-12-14_20-08-01_AR-02/html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/2026-12-14_20-08-01_AR-02/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "AR-02\\TC-02-001.spec.ts",
+      "file": "AR-02/TC-02-001.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-02-001 Verify a Danger alert enters Pending Approval, reaches all on-duty officers and is issued after officer approval within 10 minutes.",
+          "file": "AR-02/TC-02-001.spec.ts",
+          "line": 16,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-02-001 #1 Danger draft is created and moves to Pending Approval",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-001 Hulu Kelana (rural): river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Hulu Kelana (rural)"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [DANGER 08:01 | stations confirming: 1]; issued [None.]; audit [08:01 Danger draft created for Hulu Kelana (rural) / 08:00 All alerts cleared]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3767,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:02.374Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-001 Hulu Kelana (rural): river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Hulu Kelana (rural)"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [DANGER 08:01 | stations confirming: 1]; issued [None.]; audit [08:01 Danger draft created for Hulu Kelana (rural) / 08:00 All alerts cleared]"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-001-TC-02-001--dcb14-d-moves-to-Pending-Approval\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-001-TC-02-001--dcb14-d-moves-to-Pending-Approval\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b34196c92bdd7ba27073-382d6ac4d6483edba0d0",
+              "file": "AR-02/TC-02-001.spec.ts",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "TC-02-001 #2 every officer on duty receives the approval request",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no officer accounts or duty list, so the two recipients cannot be checked",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-001.spec.ts",
+                        "line": 27,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:06.850Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no officer accounts or duty list, so the two recipients cannot be checked",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-001.spec.ts",
+                            "line": 27,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "b34196c92bdd7ba27073-23c32d3f54019e18fa0b",
+              "file": "AR-02/TC-02-001.spec.ts",
+              "line": 26,
+              "column": 3
+            },
+            {
+              "title": "TC-02-001 #3 officer approves within 10 minutes and the alert is issued",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-001 Hulu Kelana (rural): river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Hulu Kelana (rural)"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [DANGER 08:01 | stations confirming: 1]; issued [None.]; audit [08:01 Danger draft created for Hulu Kelana (rural) / 08:00 All alerts cleared]"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [None.]; issued [DANGER Hulu Kelana (rural) | 08:01 | approved]; audit [08:01 Alert issued: DANGER for Hulu Kelana (rural) (approved) / 08:01 Danger draft created for Hulu Kelana (rural) / 08:00 All alerts cleared]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4175,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:06.854Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-001 Hulu Kelana (rural): river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Hulu Kelana (rural)"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [DANGER 08:01 | stations confirming: 1]; issued [None.]; audit [08:01 Danger draft created for Hulu Kelana (rural) / 08:00 All alerts cleared]"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [None.]; issued [DANGER Hulu Kelana (rural) | 08:01 | approved]; audit [08:01 Alert issued: DANGER for Hulu Kelana (rural) (approved) / 08:01 Danger draft created for Hulu Kelana (rural) / 08:00 All alerts cleared]"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-001-TC-02-001--065fe-tes-and-the-alert-is-issued\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-001-TC-02-001--065fe-tes-and-the-alert-is-issued\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b34196c92bdd7ba27073-56e44f06d6fdd7e9a52e",
+              "file": "AR-02/TC-02-001.spec.ts",
+              "line": 30,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-02\\TC-02-002.spec.ts",
+      "file": "AR-02/TC-02-002.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-02-002 Verify an officer rejects a pending Danger alert with a reason and the alert moves to Cancelled.",
+          "file": "AR-02/TC-02-002.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-02-002 #1 pending Danger is rejected with the reason \"False sensor reading\"",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-001 Hulu Kelana (rural): river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Hulu Kelana (rural)"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Draft controls before rejection: Area | Message text (optional) | Approve | Reject"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [None.]; issued [None.]; audit [08:01 Draft rejected / 08:01 Danger draft created for Hulu Kelana (rural) / 08:00 All alerts cleared]"
+                    },
+                    {
+                      "type": "partial observation",
+                      "description": "COULD NOT BE TESTED: the state name \"Cancelled (S6)\", because the dashboard does not show lifecycle state names"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 9251,
+                      "error": {
+                        "message": "Error: the rejection reason is recorded\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\nExpected substring: \u001b[32m\"False sensor reading\"\u001b[39m\nReceived string:    \u001b[31m\"08:01 Draft rejected08:01 Danger draft created for Hulu Kelana (rural)08:00 All alerts cleared\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - the rejection reason is recorded locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"log\" class=\"mono sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"08:01 Draft rejected08:01 Danger draft created for Hulu Kelana (rural)08:00 All alerts cleared\"\u001b[22m\n",
+                        "stack": "Error: the rejection reason is recorded\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\nExpected substring: \u001b[32m\"False sensor reading\"\u001b[39m\nReceived string:    \u001b[31m\"08:01 Draft rejected08:01 Danger draft created for Hulu Kelana (rural)08:00 All alerts cleared\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - the rejection reason is recorded locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"log\" class=\"mono sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"08:01 Draft rejected08:01 Danger draft created for Hulu Kelana (rural)08:00 All alerts cleared\"\u001b[22m\n\n    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-002.spec.ts:24:72",
+                        "location": {
+                          "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-002.spec.ts",
+                          "column": 72,
+                          "line": 24
+                        },
+                        "snippet": " \u001b[90m 22 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mpending\u001b[33m,\u001b[39m \u001b[32m'the alert left Pending Approval'\u001b[39m)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'None.'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'no alert is issued'\u001b[39m)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'None.'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mauditLog\u001b[33m,\u001b[39m \u001b[32m'the rejection reason is recorded'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[33mREASON\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-002.spec.ts",
+                            "column": 72,
+                            "line": 24
+                          },
+                          "message": "Error: the rejection reason is recorded\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\nExpected substring: \u001b[32m\"False sensor reading\"\u001b[39m\nReceived string:    \u001b[31m\"08:01 Draft rejected08:01 Danger draft created for Hulu Kelana (rural)08:00 All alerts cleared\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - the rejection reason is recorded locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"log\" class=\"mono sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"08:01 Draft rejected08:01 Danger draft created for Hulu Kelana (rural)08:00 All alerts cleared\"\u001b[22m\n\n\n \u001b[90m 22 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mpending\u001b[33m,\u001b[39m \u001b[32m'the alert left Pending Approval'\u001b[39m)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'None.'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'no alert is issued'\u001b[39m)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'None.'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 24 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mauditLog\u001b[33m,\u001b[39m \u001b[32m'the rejection reason is recorded'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[33mREASON\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 25 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-002.spec.ts:24:72\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:11.074Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-001 Hulu Kelana (rural): river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Hulu Kelana (rural)"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Draft controls before rejection: Area | Message text (optional) | Approve | Reject"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [None.]; issued [None.]; audit [08:01 Draft rejected / 08:01 Danger draft created for Hulu Kelana (rural) / 08:00 All alerts cleared]"
+                        },
+                        {
+                          "type": "partial observation",
+                          "description": "COULD NOT BE TESTED: the state name \"Cancelled (S6)\", because the dashboard does not show lifecycle state names"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-002-TC-02-002--92749-eason-False-sensor-reading-\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-002-TC-02-002--92749-eason-False-sensor-reading-\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-002-TC-02-002--92749-eason-False-sensor-reading-\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-002-TC-02-002--92749-eason-False-sensor-reading-\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-002.spec.ts",
+                        "column": 72,
+                        "line": 24
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "5c8e28eb5c4612037c44-fd46756ca4aa5f227639",
+              "file": "AR-02/TC-02-002.spec.ts",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-02\\TC-02-003.spec.ts",
+      "file": "AR-02/TC-02-003.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-02-003 Verify automatic release after 10 minutes with two confirming stations and two missed officer calls, no automatic release at 9 minutes, and the Reply 1 fallback with an interim Warning and the supervisor’s 5-minute decision",
+          "file": "AR-02/TC-02-003.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-02-003 #1 two stations confirm and two missed calls, alert moves to Issued",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no officer call log or call simulator to create the two missed calls, and no area adjacency settings",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                        "line": 9,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:21.066Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no officer call log or call simulator to create the two missed calls, and no area adjacency settings",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                            "line": 9,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "3776fb482fd29aa9790e-58f659d50a523de7fc97",
+              "file": "AR-02/TC-02-003.spec.ts",
+              "line": 8,
+              "column": 3
+            },
+            {
+              "title": "TC-02-003 #2 automatic release after 10 minutes with two stations and two missed calls",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no officer call log or call simulator to create two missed calls 2 minutes apart",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                        "line": 13,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:21.092Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no officer call log or call simulator to create two missed calls 2 minutes apart",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                            "line": 13,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "3776fb482fd29aa9790e-8d02b6400f851d6e951f",
+              "file": "AR-02/TC-02-003.spec.ts",
+              "line": 12,
+              "column": 3
+            },
+            {
+              "title": "TC-02-003 #3 no release at 9 minutes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: 9 minutes needs a finer clock than \"Advance clock 10 minutes\", and missed calls cannot be created",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                        "line": 17,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:21.096Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: 9 minutes needs a finer clock than \"Advance clock 10 minutes\", and missed calls cannot be created",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                            "line": 17,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "3776fb482fd29aa9790e-5628f2e59a2a54d553de",
+              "file": "AR-02/TC-02-003.spec.ts",
+              "line": 16,
+              "column": 3
+            },
+            {
+              "title": "TC-02-003 #5 TCOV-02-023 one missed call does not release Danger",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no officer call log or call simulator to create exactly one missed call",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                        "line": 21,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:21.098Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no officer call log or call simulator to create exactly one missed call",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                            "line": 21,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "3776fb482fd29aa9790e-bcc8debcdab8fc59dc7f",
+              "file": "AR-02/TC-02-003.spec.ts",
+              "line": 20,
+              "column": 3
+            },
+            {
+              "title": "TC-02-003 #6 TCOV-02-024 one confirming station and no reply for 10 minutes keeps Danger pending",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-003 Taman Sri Kelana: river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Taman Sri Kelana"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [DANGER 08:01 | stations confirming: 1]; issued [None.]; audit [08:01 Danger draft created for Taman Sri Kelana / 08:00 All alerts cleared]"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Clock advanced 08:01 -> 08:11"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [None.]; issued [DANGER Taman Sri Kelana | 08:11 | auto-release after timeout]; audit [08:11 Alert issued: DANGER for Taman Sri Kelana (auto-release after timeout) / 08:01 Danger draft created for Taman Sri Kelana / 08:00 All alerts cleared]"
+                    },
+                    {
+                      "type": "partial observation",
+                      "description": "COULD NOT BE TESTED: supervisor contact and its audit details, because the build has no supervisor or contact records"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 19217,
+                      "error": {
+                        "message": "Error: Danger is not automatically released\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\nExpected substring: not \u001b[32m\"DANGER\"\u001b[39m\nReceived string: \u001b[31m\"\u001b[7mDANGER\u001b[27m Taman Sri Kelana | 08:11 | auto-release after timeout\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Danger is not automatically released locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"iss\" class=\"sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"DANGER Taman Sri Kelana | 08:11 | auto-release after timeout\"\u001b[22m\n",
+                        "stack": "Error: Danger is not automatically released\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\nExpected substring: not \u001b[32m\"DANGER\"\u001b[39m\nReceived string: \u001b[31m\"\u001b[7mDANGER\u001b[27m Taman Sri Kelana | 08:11 | auto-release after timeout\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Danger is not automatically released locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"iss\" class=\"sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"DANGER Taman Sri Kelana | 08:11 | auto-release after timeout\"\u001b[22m\n\n    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts:37:78",
+                        "location": {
+                          "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                          "column": 78,
+                          "line": 37
+                        },
+                        "snippet": " \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m     \u001b[90m// TCS: \"Danger is not automatically released; the draft stays pending. ... the configured interim Warning goes only to the target area\"\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 37 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'Danger is not automatically released'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(\u001b[32m'DANGER'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 38 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mpending\u001b[33m,\u001b[39m \u001b[32m'the draft stays pending'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'DANGER'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'the interim Warning is issued for the target area'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m`WARNING ${area}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 40 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                            "column": 78,
+                            "line": 37
+                          },
+                          "message": "Error: Danger is not automatically released\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\nExpected substring: not \u001b[32m\"DANGER\"\u001b[39m\nReceived string: \u001b[31m\"\u001b[7mDANGER\u001b[27m Taman Sri Kelana | 08:11 | auto-release after timeout\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Danger is not automatically released locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"iss\" class=\"sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"DANGER Taman Sri Kelana | 08:11 | auto-release after timeout\"\u001b[22m\n\n\n \u001b[90m 35 |\u001b[39m\n \u001b[90m 36 |\u001b[39m     \u001b[90m// TCS: \"Danger is not automatically released; the draft stays pending. ... the configured interim Warning goes only to the target area\"\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 37 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'Danger is not automatically released'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(\u001b[32m'DANGER'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 38 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mpending\u001b[33m,\u001b[39m \u001b[32m'the draft stays pending'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'DANGER'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'the interim Warning is issued for the target area'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m`WARNING ${area}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 40 |\u001b[39m   })\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts:37:78\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                            "column": 62,
+                            "line": 38
+                          },
+                          "message": "Error: the draft stays pending\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend')\nExpected substring: \u001b[32m\"DANGER\"\u001b[39m\nReceived string:    \u001b[31m\"None.\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - the draft stays pending locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"pend\" class=\"sub\">None.</div>\u001b[22m\n\u001b[2m       - unexpected value \"None.\"\u001b[22m\n\n\n \u001b[90m 36 |\u001b[39m     \u001b[90m// TCS: \"Danger is not automatically released; the draft stays pending. ... the configured interim Warning goes only to the target area\"\u001b[39m\n \u001b[90m 37 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'Danger is not automatically released'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(\u001b[32m'DANGER'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 38 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mpending\u001b[33m,\u001b[39m \u001b[32m'the draft stays pending'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'DANGER'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 39 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'the interim Warning is issued for the target area'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m`WARNING ${area}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 40 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts:38:62\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                            "column": 87,
+                            "line": 39
+                          },
+                          "message": "Error: the interim Warning is issued for the target area\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\nExpected substring: \u001b[32m\"\u001b[7mWARNING\u001b[27m Taman Sri Kelana\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mDANGER\u001b[27m Taman Sri Kelana\u001b[7m | 08:11 | auto-release after timeout\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - the interim Warning is issued for the target area locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"iss\" class=\"sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"DANGER Taman Sri Kelana | 08:11 | auto-release after timeout\"\u001b[22m\n\n\n \u001b[90m 37 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'Danger is not automatically released'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(\u001b[32m'DANGER'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mpending\u001b[33m,\u001b[39m \u001b[32m'the draft stays pending'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'DANGER'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'the interim Warning is issued for the target area'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m`WARNING ${area}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m\n \u001b[90m 42 |\u001b[39m   test(\u001b[32m'TC-02-003 #7 TCOV-02-025 supervisor approves at 3 minutes'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts:39:87\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:21.100Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-003 Taman Sri Kelana: river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Taman Sri Kelana"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [DANGER 08:01 | stations confirming: 1]; issued [None.]; audit [08:01 Danger draft created for Taman Sri Kelana / 08:00 All alerts cleared]"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Clock advanced 08:01 -> 08:11"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [None.]; issued [DANGER Taman Sri Kelana | 08:11 | auto-release after timeout]; audit [08:11 Alert issued: DANGER for Taman Sri Kelana (auto-release after timeout) / 08:01 Danger draft created for Taman Sri Kelana / 08:00 All alerts cleared]"
+                        },
+                        {
+                          "type": "partial observation",
+                          "description": "COULD NOT BE TESTED: supervisor contact and its audit details, because the build has no supervisor or contact records"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-003-TC-02-003--751fc-inutes-keeps-Danger-pending\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-003-TC-02-003--751fc-inutes-keeps-Danger-pending\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-003-TC-02-003--751fc-inutes-keeps-Danger-pending\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-003-TC-02-003--751fc-inutes-keeps-Danger-pending\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                        "column": 78,
+                        "line": 37
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "3776fb482fd29aa9790e-90f431995d835c8bc227",
+              "file": "AR-02/TC-02-003.spec.ts",
+              "line": 24,
+              "column": 3
+            },
+            {
+              "title": "TC-02-003 #7 TCOV-02-025 supervisor approves at 3 minutes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no supervisor account, and 3 minutes needs a finer clock than \"Advance clock 10 minutes\"",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                        "line": 43,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 3,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:41.359Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no supervisor account, and 3 minutes needs a finer clock than \"Advance clock 10 minutes\"",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                            "line": 43,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "3776fb482fd29aa9790e-cc8a5c805d40b3a49d00",
+              "file": "AR-02/TC-02-003.spec.ts",
+              "line": 42,
+              "column": 3
+            },
+            {
+              "title": "TC-02-003 #8 TCOV-02-026 no supervisor reply in 5 minutes escalates to the next supervisor",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no supervisor accounts, and 5 minutes needs a finer clock than \"Advance clock 10 minutes\"",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                        "line": 47,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:41.390Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no supervisor accounts, and 5 minutes needs a finer clock than \"Advance clock 10 minutes\"",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-003.spec.ts",
+                            "line": 47,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "3776fb482fd29aa9790e-bdf1056520aee820de31",
+              "file": "AR-02/TC-02-003.spec.ts",
+              "line": 46,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-02\\TC-02-004.spec.ts",
+      "file": "AR-02/TC-02-004.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-02-004 Verify the SMS delivery timer starts at alert release rather than Draft creation.",
+          "file": "AR-02/TC-02-004.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-02-004 #1 draft at 08:00, release at 08:07, SMS arrives by 08:12",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: 08:07 and 08:12 need a finer clock than \"Advance clock 10 minutes\", and the build has no SMS receipt times",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-004.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:41.421Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: 08:07 and 08:12 need a finer clock than \"Advance clock 10 minutes\", and the build has no SMS receipt times",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-004.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "c3774374290a329bf487-1c746f2ea8b1cfcc1260",
+              "file": "AR-02/TC-02-004.spec.ts",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-02\\TC-02-005.spec.ts",
+      "file": "AR-02/TC-02-005.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-02-005 Verify an officer can edit approved message fields without changing the affected area or entering free text.",
+          "file": "AR-02/TC-02-005.spec.ts",
+          "line": 15,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-02-005 #1 approved action \"Move to higher ground\" is shown in the released alert",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the draft has no approved-action field (only Area and \"Message text (optional)\" are shown)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts",
+                        "line": 17,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:41.438Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the draft has no approved-action field (only Area and \"Message text (optional)\" are shown)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts",
+                            "line": 17,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "0ad3c86fbd7b64578f9b-9cca374f5cef25ca07ca",
+              "file": "AR-02/TC-02-005.spec.ts",
+              "line": 16,
+              "column": 3
+            },
+            {
+              "title": "TC-02-005 #2 changing the area to Industrial Park is blocked",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-003 Taman Sri Kelana: river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Taman Sri Kelana"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [None.]; issued [DANGER Industrial Park | 08:01 | approved]; audit [08:01 Alert issued: DANGER for Industrial Park (approved) / 08:01 Danger draft created for Taman Sri Kelana / 08:00 All alerts cleared]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 13439,
+                      "error": {
+                        "message": "Error: draft area stays Taman Sri Kelana\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('select').first().locator('option:checked')\nExpected: \u001b[32m\"Taman Sri Kelana\"\u001b[39m\nReceived: \u001b[31m\"Industrial Park\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - draft area stays Taman Sri Kelana locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('select').first().locator('option:checked') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('select').first().locator('option:checked')\u001b[22m\n\u001b[2m    13 × locator resolved to <option value=\"5\">Industrial Park</option>\u001b[22m\n\u001b[2m       - unexpected value \"Industrial Park\"\u001b[22m\n",
+                        "stack": "Error: draft area stays Taman Sri Kelana\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('select').first().locator('option:checked')\nExpected: \u001b[32m\"Taman Sri Kelana\"\u001b[39m\nReceived: \u001b[31m\"Industrial Park\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - draft area stays Taman Sri Kelana locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('select').first().locator('option:checked') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('select').first().locator('option:checked')\u001b[22m\n\u001b[2m    13 × locator resolved to <option value=\"5\">Industrial Park</option>\u001b[22m\n\u001b[2m       - unexpected value \"Industrial Park\"\u001b[22m\n\n    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts:25:92",
+                        "location": {
+                          "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts",
+                          "column": 92,
+                          "line": 25
+                        },
+                        "snippet": " \u001b[90m 23 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m area\u001b[33m.\u001b[39misEnabled()) \u001b[36mawait\u001b[39m area\u001b[33m.\u001b[39mselectOption({ label\u001b[33m:\u001b[39m \u001b[32m'Industrial Park'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[90m// TCS: \"the change is blocked and the area stays Taman Sri Kelana.\" (check the Draft and the release record)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(area\u001b[33m.\u001b[39mlocator(\u001b[32m'option:checked'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'draft area stays Taman Sri Kelana'\u001b[39m)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Taman Sri Kelana'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mapprovePendingDanger()\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mrecordDashboard()\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'released area stays Taman Sri Kelana'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'DANGER Taman Sri Kelana'\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts",
+                            "column": 92,
+                            "line": 25
+                          },
+                          "message": "Error: draft area stays Taman Sri Kelana\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('select').first().locator('option:checked')\nExpected: \u001b[32m\"Taman Sri Kelana\"\u001b[39m\nReceived: \u001b[31m\"Industrial Park\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - draft area stays Taman Sri Kelana locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('select').first().locator('option:checked') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('select').first().locator('option:checked')\u001b[22m\n\u001b[2m    13 × locator resolved to <option value=\"5\">Industrial Park</option>\u001b[22m\n\u001b[2m       - unexpected value \"Industrial Park\"\u001b[22m\n\n\n \u001b[90m 23 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m area\u001b[33m.\u001b[39misEnabled()) \u001b[36mawait\u001b[39m area\u001b[33m.\u001b[39mselectOption({ label\u001b[33m:\u001b[39m \u001b[32m'Industrial Park'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[90m// TCS: \"the change is blocked and the area stays Taman Sri Kelana.\" (check the Draft and the release record)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 25 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(area\u001b[33m.\u001b[39mlocator(\u001b[32m'option:checked'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'draft area stays Taman Sri Kelana'\u001b[39m)\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Taman Sri Kelana'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mapprovePendingDanger()\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mrecordDashboard()\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'released area stays Taman Sri Kelana'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'DANGER Taman Sri Kelana'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts:25:92\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts",
+                            "column": 74,
+                            "line": 28
+                          },
+                          "message": "Error: released area stays Taman Sri Kelana\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\nExpected substring: \u001b[32m\"DANGER \u001b[7mTaman Sri Kelana\u001b[27m\"\u001b[39m\nReceived string:    \u001b[31m\"DANGER \u001b[7mIndustrial Park | 08:01 | approved\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - released area stays Taman Sri Kelana locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"iss\" class=\"sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"DANGER Industrial Park | 08:01 | approved\"\u001b[22m\n\n\n \u001b[90m 26 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mapprovePendingDanger()\u001b[33m;\u001b[39m\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mrecordDashboard()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 28 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'released area stays Taman Sri Kelana'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'DANGER Taman Sri Kelana'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 29 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 30 |\u001b[39m\n \u001b[90m 31 |\u001b[39m   test(\u001b[32m'TC-02-005 #3 free text \"TEST MESSAGE\" is blocked'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts:28:74\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:41.441Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-003 Taman Sri Kelana: river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Taman Sri Kelana"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [None.]; issued [DANGER Industrial Park | 08:01 | approved]; audit [08:01 Alert issued: DANGER for Industrial Park (approved) / 08:01 Danger draft created for Taman Sri Kelana / 08:00 All alerts cleared]"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-005-TC-02-005--75888--Industrial-Park-is-blocked\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-005-TC-02-005--75888--Industrial-Park-is-blocked\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-005-TC-02-005--75888--Industrial-Park-is-blocked\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-005-TC-02-005--75888--Industrial-Park-is-blocked\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts",
+                        "column": 92,
+                        "line": 25
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0ad3c86fbd7b64578f9b-c64347f49b6f0e1b1211",
+              "file": "AR-02/TC-02-005.spec.ts",
+              "line": 20,
+              "column": 3
+            },
+            {
+              "title": "TC-02-005 #3 free text \"TEST MESSAGE\" is blocked",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-003 Taman Sri Kelana: river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Taman Sri Kelana"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Draft message field after typing: \"TEST MESSAGE\""
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [None.]; issued [DANGER Taman Sri Kelana | 08:01 | approved | TEST MESSAGE]; audit [08:01 Alert issued: DANGER for Taman Sri Kelana (approved) / 08:01 Danger draft created for Taman Sri Kelana / 08:00 All alerts cleared]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 13435,
+                      "error": {
+                        "message": "Error: the draft does not accept the free text\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('input').first()\nExpected: not \u001b[32m\"TEST MESSAGE\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mTEST MESSAGE\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - the draft does not accept the free text locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('input').first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('input').first()\u001b[22m\n\u001b[2m    13 × locator resolved to <input value=\"\" data-em=\"1\"/>\u001b[22m\n\u001b[2m       - unexpected value \"TEST MESSAGE\"\u001b[22m\n",
+                        "stack": "Error: the draft does not accept the free text\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('input').first()\nExpected: not \u001b[32m\"TEST MESSAGE\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mTEST MESSAGE\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - the draft does not accept the free text locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('input').first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('input').first()\u001b[22m\n\u001b[2m    13 × locator resolved to <input value=\"\" data-em=\"1\"/>\u001b[22m\n\u001b[2m       - unexpected value \"TEST MESSAGE\"\u001b[22m\n\n    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts:36:79",
+                        "location": {
+                          "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts",
+                          "column": 79,
+                          "line": 36
+                        },
+                        "snippet": " \u001b[90m 34 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m message\u001b[33m.\u001b[39misEditable()) \u001b[36mawait\u001b[39m message\u001b[33m.\u001b[39mfill(\u001b[32m'TEST MESSAGE'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m     \u001b[90m// TCS: \"the edit is blocked (A-06).\" (check the Draft and the release record)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(message\u001b[33m,\u001b[39m \u001b[32m'the draft does not accept the free text'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'TEST MESSAGE'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m     note(\u001b[32m'evidence'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m`Draft message field after typing: \"${await message.inputValue()}\"`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mapprovePendingDanger()\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mrecordDashboard()\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts",
+                            "column": 79,
+                            "line": 36
+                          },
+                          "message": "Error: the draft does not accept the free text\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('input').first()\nExpected: not \u001b[32m\"TEST MESSAGE\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mTEST MESSAGE\u001b[27m\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - the draft does not accept the free text locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('input').first() with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#pend').locator('input').first()\u001b[22m\n\u001b[2m    13 × locator resolved to <input value=\"\" data-em=\"1\"/>\u001b[22m\n\u001b[2m       - unexpected value \"TEST MESSAGE\"\u001b[22m\n\n\n \u001b[90m 34 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m message\u001b[33m.\u001b[39misEditable()) \u001b[36mawait\u001b[39m message\u001b[33m.\u001b[39mfill(\u001b[32m'TEST MESSAGE'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m     \u001b[90m// TCS: \"the edit is blocked (A-06).\" (check the Draft and the release record)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(message\u001b[33m,\u001b[39m \u001b[32m'the draft does not accept the free text'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'TEST MESSAGE'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m     note(\u001b[32m'evidence'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m`Draft message field after typing: \"${await message.inputValue()}\"`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mapprovePendingDanger()\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mrecordDashboard()\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts:36:79\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts",
+                            "column": 91,
+                            "line": 40
+                          },
+                          "message": "Error: the released alert does not contain the free text\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\nExpected substring: not \u001b[32m\"TEST MESSAGE\"\u001b[39m\nReceived string: \u001b[31m\"DANGER Taman Sri Kelana | 08:01 | approved | \u001b[7mTEST MESSAGE\u001b[27m\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - the released alert does not contain the free text locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#iss')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"iss\" class=\"sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"DANGER Taman Sri Kelana | 08:01 | approved | TEST MESSAGE\"\u001b[22m\n\n\n \u001b[90m 38 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mapprovePendingDanger()\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mrecordDashboard()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 40 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39missued\u001b[33m,\u001b[39m \u001b[32m'the released alert does not contain the free text'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(\u001b[32m'TEST MESSAGE'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 41 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts:40:91\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:08:55.903Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-003 Taman Sri Kelana: river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Taman Sri Kelana"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Draft message field after typing: \"TEST MESSAGE\""
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [None.]; issued [DANGER Taman Sri Kelana | 08:01 | approved | TEST MESSAGE]; audit [08:01 Alert issued: DANGER for Taman Sri Kelana (approved) / 08:01 Danger draft created for Taman Sri Kelana / 08:00 All alerts cleared]"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-005-TC-02-005--16b65-ext-TEST-MESSAGE-is-blocked\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-005-TC-02-005--16b65-ext-TEST-MESSAGE-is-blocked\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-005-TC-02-005--16b65-ext-TEST-MESSAGE-is-blocked\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-005-TC-02-005--16b65-ext-TEST-MESSAGE-is-blocked\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-005.spec.ts",
+                        "column": 79,
+                        "line": 36
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0ad3c86fbd7b64578f9b-fd2f1d960a9ef8517320",
+              "file": "AR-02/TC-02-005.spec.ts",
+              "line": 31,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-02\\TC-02-006.spec.ts",
+      "file": "AR-02/TC-02-006.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-02-006 Verify escalation from Warning to Danger changes the alert state and sends a new alert to all affected subscribers.",
+          "file": "AR-02/TC-02-006.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-02-006 #1 issued Warning escalates to Danger",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-007 Student Hostel Zone: river 2.5 m, rain 60 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WARNING for Student Hostel Zone"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:02 KLN-007 Student Hostel Zone: river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Student Hostel Zone"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [None.]; issued [DANGER Student Hostel Zone | 08:02 | approved / WARNING Student Hostel Zone | 08:01 | auto]; audit [08:02 Alert issued: DANGER for Student Hostel Zone (approved) / 08:02 Danger draft created for Student Hostel Zone / 08:01 Alert issued: WARNING for Student Hostel Zone (auto) / 08:00 All alerts cleared]"
+                    },
+                    {
+                      "type": "partial observation",
+                      "description": "COULD NOT BE TESTED: the state name \"Escalated (S4)\", because the dashboard does not show lifecycle state names"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4660,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:09:10.411Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-007 Student Hostel Zone: river 2.5 m, rain 60 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WARNING for Student Hostel Zone"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:02 KLN-007 Student Hostel Zone: river 2.5 m, rain 80 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: DANGER for Student Hostel Zone"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [None.]; issued [DANGER Student Hostel Zone | 08:02 | approved / WARNING Student Hostel Zone | 08:01 | auto]; audit [08:02 Alert issued: DANGER for Student Hostel Zone (approved) / 08:02 Danger draft created for Student Hostel Zone / 08:01 Alert issued: WARNING for Student Hostel Zone (auto) / 08:00 All alerts cleared]"
+                        },
+                        {
+                          "type": "partial observation",
+                          "description": "COULD NOT BE TESTED: the state name \"Escalated (S4)\", because the dashboard does not show lifecycle state names"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-006-TC-02-006--3918e-Warning-escalates-to-Danger\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-006-TC-02-006--3918e-Warning-escalates-to-Danger\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4f980b52f4d74e741c0b-78cd5be4c288f283ff33",
+              "file": "AR-02/TC-02-006.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-02-006 #2 all 3 subscribers in the area receive the new Danger alert",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build keeps one subscriber at a time (a second registration replaces the first), so 3 recipients cannot be set up or compared",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-006.spec.ts",
+                        "line": 24,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 50,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:09:15.322Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build keeps one subscriber at a time (a second registration replaces the first), so 3 recipients cannot be set up or compared",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-006.spec.ts",
+                            "line": 24,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "4f980b52f4d74e741c0b-8dc156700d3b9316b286",
+              "file": "AR-02/TC-02-006.spec.ts",
+              "line": 23,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-02\\TC-02-007.spec.ts",
+      "file": "AR-02/TC-02-007.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-02-007 Verify issued and escalated alerts resolve after 30 minutes below Watch and an approved all-clear, and that 29 minutes does not trigger an all-clear proposal.",
+          "file": "AR-02/TC-02-007.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-02-007 #1 issued alert resolves after 30 minutes below Watch",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-002 Kelana Town: river 2.5 m, rain 60 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WARNING for Kelana Town"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:02 KLN-002 Kelana Town: river 2.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: NORMAL for Kelana Town"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Clock advanced 08:02 -> 08:12"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:13 KLN-002 Kelana Town: river 2.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: NORMAL for Kelana Town"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Clock advanced 08:13 -> 08:23"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:24 KLN-002 Kelana Town: river 2.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: NORMAL for Kelana Town"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Clock advanced 08:24 -> 08:34"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:35 KLN-002 Kelana Town: river 2.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: NORMAL for Kelana Town"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [None.]; issued [WARNING Kelana Town | 08:01 | auto]; audit [08:01 Alert issued: WARNING for Kelana Town (auto) / 08:00 All alerts cleared]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 12265,
+                      "error": {
+                        "message": "Error: an all-clear is proposed after 30 minutes below Watch\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('section:visible')\nTimeout: 5000ms\nExpected pattern: \u001b[32m/all[- ]clear/i\u001b[39m\nReceived string:  \u001b[31m\"SDMU officer dashboard\u001b[39m\n\u001b[31mAdvance clock 10 minutesClear all alerts\u001b[39m\n\u001b[31mDanger alerts awaiting approvalNone.\u001b[39m\n\u001b[31mIssued alertsWARNING Kelana Town | 08:01 | auto\u001b[39m\n\u001b[31mVolunteer reportsNone.\u001b[39m\n\u001b[31mAudit log08:01 Alert issued: WARNING for Kelana Town (auto)08:00 All alerts cleared\"\u001b[39m\n\nCall log:\n\u001b[2m  - an all-clear is proposed after 30 minutes below Watch locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('section:visible') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('section:visible')\u001b[22m\n\u001b[2m    14 × locator resolved to <section id=\"p-dash\" class=\"p on\">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"SDMU officer dashboard\u001b[22m\n\u001b[2mAdvance clock 10 minutesClear all alerts\u001b[22m\n\u001b[2mDanger alerts awaiting approvalNone.\u001b[22m\n\u001b[2mIssued alertsWARNING Kelana Town | 08:01 | auto\u001b[22m\n\u001b[2mVolunteer reportsNone.\u001b[22m\n\u001b[2mAudit log08:01 Alert issued: WARNING for Kelana Town (auto)08:00 All alerts cleared\"\u001b[22m\n",
+                        "stack": "Error: an all-clear is proposed after 30 minutes below Watch\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('section:visible')\nTimeout: 5000ms\nExpected pattern: \u001b[32m/all[- ]clear/i\u001b[39m\nReceived string:  \u001b[31m\"SDMU officer dashboard\u001b[39m\n\u001b[31mAdvance clock 10 minutesClear all alerts\u001b[39m\n\u001b[31mDanger alerts awaiting approvalNone.\u001b[39m\n\u001b[31mIssued alertsWARNING Kelana Town | 08:01 | auto\u001b[39m\n\u001b[31mVolunteer reportsNone.\u001b[39m\n\u001b[31mAudit log08:01 Alert issued: WARNING for Kelana Town (auto)08:00 All alerts cleared\"\u001b[39m\n\nCall log:\n\u001b[2m  - an all-clear is proposed after 30 minutes below Watch locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('section:visible') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('section:visible')\u001b[22m\n\u001b[2m    14 × locator resolved to <section id=\"p-dash\" class=\"p on\">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"SDMU officer dashboard\u001b[22m\n\u001b[2mAdvance clock 10 minutesClear all alerts\u001b[22m\n\u001b[2mDanger alerts awaiting approvalNone.\u001b[22m\n\u001b[2mIssued alertsWARNING Kelana Town | 08:01 | auto\u001b[22m\n\u001b[2mVolunteer reportsNone.\u001b[22m\n\u001b[2mAudit log08:01 Alert issued: WARNING for Kelana Town (auto)08:00 All alerts cleared\"\u001b[22m\n\n    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-007.spec.ts:23:110",
+                        "location": {
+                          "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-007.spec.ts",
+                          "column": 110,
+                          "line": 23
+                        },
+                        "snippet": " \u001b[90m 21 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mrecordDashboard()\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m     \u001b[90m// TCS: \"The alert moves from Issued (S3) to Resolved (S5)\" after the all-clear is approved. The engine must propose it first.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bw\u001b[33m.\u001b[39mapp\u001b[33m.\u001b[39mlocator(\u001b[32m'section:visible'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'an all-clear is proposed after 30 minutes below Watch'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[33mALL_CLEAR\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[90m// Not reachable in BW-0.9.3-RC1: no all-clear control has ever been seen, so its selector cannot be verified (SPR-04).\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m'SCRIPT INCOMPLETE: an all-clear proposal is now shown; add its approval control and the Resolved check'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-007.spec.ts",
+                            "column": 110,
+                            "line": 23
+                          },
+                          "message": "Error: an all-clear is proposed after 30 minutes below Watch\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('section:visible')\nTimeout: 5000ms\nExpected pattern: \u001b[32m/all[- ]clear/i\u001b[39m\nReceived string:  \u001b[31m\"SDMU officer dashboard\u001b[39m\n\u001b[31mAdvance clock 10 minutesClear all alerts\u001b[39m\n\u001b[31mDanger alerts awaiting approvalNone.\u001b[39m\n\u001b[31mIssued alertsWARNING Kelana Town | 08:01 | auto\u001b[39m\n\u001b[31mVolunteer reportsNone.\u001b[39m\n\u001b[31mAudit log08:01 Alert issued: WARNING for Kelana Town (auto)08:00 All alerts cleared\"\u001b[39m\n\nCall log:\n\u001b[2m  - an all-clear is proposed after 30 minutes below Watch locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('section:visible') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('section:visible')\u001b[22m\n\u001b[2m    14 × locator resolved to <section id=\"p-dash\" class=\"p on\">…</section>\u001b[22m\n\u001b[2m       - unexpected value \"SDMU officer dashboard\u001b[22m\n\u001b[2mAdvance clock 10 minutesClear all alerts\u001b[22m\n\u001b[2mDanger alerts awaiting approvalNone.\u001b[22m\n\u001b[2mIssued alertsWARNING Kelana Town | 08:01 | auto\u001b[22m\n\u001b[2mVolunteer reportsNone.\u001b[22m\n\u001b[2mAudit log08:01 Alert issued: WARNING for Kelana Town (auto)08:00 All alerts cleared\"\u001b[22m\n\n\n \u001b[90m 21 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mrecordDashboard()\u001b[33m;\u001b[39m\n \u001b[90m 22 |\u001b[39m     \u001b[90m// TCS: \"The alert moves from Issued (S3) to Resolved (S5)\" after the all-clear is approved. The engine must propose it first.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 23 |\u001b[39m     \u001b[36mawait\u001b[39m expect(bw\u001b[33m.\u001b[39mapp\u001b[33m.\u001b[39mlocator(\u001b[32m'section:visible'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'an all-clear is proposed after 30 minutes below Watch'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[33mALL_CLEAR\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 24 |\u001b[39m     \u001b[90m// Not reachable in BW-0.9.3-RC1: no all-clear control has ever been seen, so its selector cannot be verified (SPR-04).\u001b[39m\n \u001b[90m 25 |\u001b[39m     \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m'SCRIPT INCOMPLETE: an all-clear proposal is now shown; add its approval control and the Resolved check'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 26 |\u001b[39m   })\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-007.spec.ts:23:110\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:09:16.144Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-002 Kelana Town: river 2.5 m, rain 60 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WARNING for Kelana Town"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:02 KLN-002 Kelana Town: river 2.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: NORMAL for Kelana Town"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Clock advanced 08:02 -> 08:12"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:13 KLN-002 Kelana Town: river 2.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: NORMAL for Kelana Town"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Clock advanced 08:13 -> 08:23"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:24 KLN-002 Kelana Town: river 2.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: NORMAL for Kelana Town"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Clock advanced 08:24 -> 08:34"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:35 KLN-002 Kelana Town: river 2.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: NORMAL for Kelana Town"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [None.]; issued [WARNING Kelana Town | 08:01 | auto]; audit [08:01 Alert issued: WARNING for Kelana Town (auto) / 08:00 All alerts cleared]"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-007-TC-02-007--24725-fter-30-minutes-below-Watch\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-007-TC-02-007--24725-fter-30-minutes-below-Watch\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-007-TC-02-007--24725-fter-30-minutes-below-Watch\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-007-TC-02-007--24725-fter-30-minutes-below-Watch\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-007.spec.ts",
+                        "column": 110,
+                        "line": 23
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d2e840ae516f0cd443b4-2e7d26118f602139680c",
+              "file": "AR-02/TC-02-007.spec.ts",
+              "line": 12,
+              "column": 3
+            },
+            {
+              "title": "TC-02-007 #2 escalated alert resolves after 30 minutes below Watch",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1), so there is nothing to approve",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-007.spec.ts",
+                        "line": 29,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 2,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:09:29.189Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1), so there is nothing to approve",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-007.spec.ts",
+                            "line": 29,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d2e840ae516f0cd443b4-743b7aa436e1e3b5df79",
+              "file": "AR-02/TC-02-007.spec.ts",
+              "line": 28,
+              "column": 3
+            },
+            {
+              "title": "TC-02-007 #3 officer approves the proposed all-clear and the alert is resolved",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1), so there is nothing to approve",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-007.spec.ts",
+                        "line": 33,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:09:29.219Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1), so there is nothing to approve",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-007.spec.ts",
+                            "line": 33,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d2e840ae516f0cd443b4-4544e2add3497d09bc94",
+              "file": "AR-02/TC-02-007.spec.ts",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "TC-02-007 #4 29 minutes below Watch proposes no all-clear and the alert stays active",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-002 Kelana Town: river 2.5 m, rain 60 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WARNING for Kelana Town"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:02 KLN-002 Kelana Town: river 2.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: NORMAL for Kelana Town"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Clock advanced 08:02 -> 08:12"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Clock advanced 08:12 -> 08:22"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Displayed clock before the 9-minute wait: 08:22; after: 08:22"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [None.]; issued [WARNING Kelana Town | 08:01 | auto]; audit [08:01 Alert issued: WARNING for Kelana Town (auto) / 08:00 All alerts cleared]"
+                    },
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the displayed clock does not follow real time (08:22 before and 08:22 after a 9-minute wait), so 29 minutes cannot be reached",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-007.spec.ts",
+                        "line": 49,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 555889,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:09:29.224Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-002 Kelana Town: river 2.5 m, rain 60 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WARNING for Kelana Town"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:02 KLN-002 Kelana Town: river 2.5 m, rain 10 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: NORMAL for Kelana Town"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Clock advanced 08:02 -> 08:12"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Clock advanced 08:12 -> 08:22"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Displayed clock before the 9-minute wait: 08:22; after: 08:22"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [None.]; issued [WARNING Kelana Town | 08:01 | auto]; audit [08:01 Alert issued: WARNING for Kelana Town (auto) / 08:00 All alerts cleared]"
+                        },
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the displayed clock does not follow real time (08:22 before and 08:22 after a 9-minute wait), so 29 minutes cannot be reached",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-007.spec.ts",
+                            "line": 49,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-007-TC-02-007--a77f0--and-the-alert-stays-active\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-08-01_AR-02\\test-results\\AR-02-TC-02-007-TC-02-007--a77f0--and-the-alert-stays-active\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d2e840ae516f0cd443b4-4d42e9fdd0c0c37ba474",
+              "file": "AR-02/TC-02-007.spec.ts",
+              "line": 36,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-02\\TC-02-008.spec.ts",
+      "file": "AR-02/TC-02-008.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-02-008 Verify a rejected all-clear leaves the alert active, and no response for 60 minutes sends the all-clear to another authorised officer.",
+          "file": "AR-02/TC-02-008.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-02-008 #1 rejected all-clear leaves the alert active",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1), so there is nothing to reject",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-008.spec.ts",
+                        "line": 7,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:18:45.360Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1), so there is nothing to reject",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-008.spec.ts",
+                            "line": 7,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "9041f3d51c121a758f0f-ac50a7edf539060c71cc",
+              "file": "AR-02/TC-02-008.spec.ts",
+              "line": 6,
+              "column": 3
+            },
+            {
+              "title": "TC-02-008 #2 no response in 60 minutes sends the all-clear to another officer",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1); the build also has no officer accounts",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-008.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 2,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:18:45.364Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1); the build also has no officer accounts",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-008.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "9041f3d51c121a758f0f-f91131e2428ec1c4a6e2",
+              "file": "AR-02/TC-02-008.spec.ts",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-02\\TC-02-009.spec.ts",
+      "file": "AR-02/TC-02-009.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-02-009 Verify a resolved alert is archived after all-clear delivery is attempted, and a cancelled alert after 24 hours.",
+          "file": "AR-02/TC-02-009.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-02-009 #1 resolved alert is archived after the all-clear delivery attempt",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1), so no alert can reach Resolved",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-009.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:18:45.412Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1), so no alert can reach Resolved",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-009.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "391ccc3c489af8b3d223-78cc862866577e12fa88",
+              "file": "AR-02/TC-02-009.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-02-009 #2 cancelled alert is archived after 24 hours",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no archive view, and a rejected draft disappears from the dashboard, so Cancelled and Archived cannot be told apart",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-009.spec.ts",
+                        "line": 9,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:18:45.415Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no archive view, and a rejected draft disappears from the dashboard, so Cancelled and Archived cannot be told apart",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-02\\TC-02-009.spec.ts",
+                            "line": 9,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "391ccc3c489af8b3d223-eb07b989de4609c452cd",
+              "file": "AR-02/TC-02-009.spec.ts",
+              "line": 8,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T12:08:01.909Z",
+    "duration": 643674.4480000001,
+    "expected": 3,
+    "skipped": 17,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}

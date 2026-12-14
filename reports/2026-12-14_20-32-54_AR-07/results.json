@@ -1,0 +1,864 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/AR-07"
+    ],
+    "configFile": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\playwright.config.ts",
+    "rootDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/User/Projects/playwright_software_testing_assignment/reports/2026-12-14_20-32-54_AR-07/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-54_AR-07\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "snapshotDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "chrome",
+          "video": "on",
+          "screenshot": "on",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/2026-12-14_20-32-54_AR-07/html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/2026-12-14_20-32-54_AR-07/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "AR-07\\TC-07-001.spec.ts",
+      "file": "AR-07/TC-07-001.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-07-001 Verify the 3-location limit, channel and language preferences, registration channels and unsubscribe deletion.",
+          "file": "AR-07/TC-07-001.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-07-001 #1 three locations are saved and a Watch push arrives for Work",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Registered 000-0000001, English, Push notification; locations: Kelana Town, Industrial Park, Student Hostel Zone"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-006 Industrial Park: river 2.5 m, rain 40 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WATCH for Industrial Park"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "My alerts at 08:01: WATCH Industrial Park / PUSH (08:01) WATCH alert: Industrial Park."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2690,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:55.440Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Registered 000-0000001, English, Push notification; locations: Kelana Town, Industrial Park, Student Hostel Zone"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-006 Industrial Park: river 2.5 m, rain 40 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WATCH for Industrial Park"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "My alerts at 08:01: WATCH Industrial Park / PUSH (08:01) WATCH alert: Industrial Park."
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-54_AR-07\\test-results\\AR-07-TC-07-001-TC-07-001--f496f-Watch-push-arrives-for-Work\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-54_AR-07\\test-results\\AR-07-TC-07-001-TC-07-001--f496f-Watch-push-arrives-for-Work\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c677555843e9794fd156-fbbe6001bb8acc59d953",
+              "file": "AR-07/TC-07-001.spec.ts",
+              "line": 12,
+              "column": 3
+            },
+            {
+              "title": "TC-07-001 #2 Push + SMS and English are saved and later alerts follow them",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Channel options: Push notification, SMS, Voice call"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-002 Kelana Town: river 2.5 m, rain 60 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WARNING for Kelana Town"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "My alerts at 08:01: WARNING Kelana Town / PUSH (08:01) WARNING alert: Kelana Town. Be ready to move."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7442,
+                      "error": {
+                        "message": "Error: Push and SMS can both be selected\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m2\u001b[39m\nReceived length: \u001b[31m1\u001b[39m\nReceived array:  \u001b[31m[\"push\"]\u001b[39m",
+                        "stack": "Error: Push and SMS can both be selected\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m2\u001b[39m\nReceived length: \u001b[31m1\u001b[39m\nReceived array:  \u001b[31m[\"push\"]\u001b[39m\n    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts:40:62",
+                        "location": {
+                          "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts",
+                          "column": 62,
+                          "line": 40
+                        },
+                        "snippet": " \u001b[90m 38 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mrecordInbox()\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m     \u001b[90m// TCS: \"preferences are saved to the profile and subsequent alerts follow the chosen channels and language.\"\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 40 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(chosen\u001b[33m,\u001b[39m \u001b[32m'Push and SMS can both be selected'\u001b[39m)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 41 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39malertsFor(\u001b[33mHOME\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Warning'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'PUSH'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'the alert arrives by push'\u001b[39m)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39malertsFor(\u001b[33mHOME\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Warning'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'SMS'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'the alert arrives by SMS'\u001b[39m)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39malertsFor(\u001b[33mHOME\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Warning'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m,\u001b[39m \u001b[32m'the alert is in English'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'WARNING alert'\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts",
+                            "column": 62,
+                            "line": 40
+                          },
+                          "message": "Error: Push and SMS can both be selected\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoHaveLength\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected length: \u001b[32m2\u001b[39m\nReceived length: \u001b[31m1\u001b[39m\nReceived array:  \u001b[31m[\"push\"]\u001b[39m\n\n \u001b[90m 38 |\u001b[39m     \u001b[36mawait\u001b[39m bw\u001b[33m.\u001b[39mrecordInbox()\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m     \u001b[90m// TCS: \"preferences are saved to the profile and subsequent alerts follow the chosen channels and language.\"\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 40 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(chosen\u001b[33m,\u001b[39m \u001b[32m'Push and SMS can both be selected'\u001b[39m)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 41 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39malertsFor(\u001b[33mHOME\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Warning'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'PUSH'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'the alert arrives by push'\u001b[39m)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39malertsFor(\u001b[33mHOME\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Warning'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'SMS'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'the alert arrives by SMS'\u001b[39m)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39malertsFor(\u001b[33mHOME\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Warning'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m,\u001b[39m \u001b[32m'the alert is in English'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'WARNING alert'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts:40:62\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts",
+                            "column": 89,
+                            "line": 42
+                          },
+                          "message": "Error: the alert arrives by SMS\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#inbox').locator('.it').filter({ hasText: /^\\s*Warning\\s*Kelana Town/i }).filter({ hasText: 'SMS' })\nExpected: \u001b[32m1\u001b[39m\nReceived: \u001b[31m0\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - the alert arrives by SMS locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#inbox').locator('.it').filter({ hasText: /^\\s*Warning\\s*Kelana Town/i }).filter({ hasText: 'SMS' }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#inbox').locator('.it').filter({ hasText: /^\\s*Warning\\s*Kelana Town/i }).filter({ hasText: 'SMS' })\u001b[22m\n\u001b[2m    14 × locator resolved to 0 elements\u001b[22m\n\u001b[2m       - unexpected value \"0\"\u001b[22m\n\n\n \u001b[90m 40 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(chosen\u001b[33m,\u001b[39m \u001b[32m'Push and SMS can both be selected'\u001b[39m)\u001b[33m.\u001b[39mtoHaveLength(\u001b[35m2\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 41 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39malertsFor(\u001b[33mHOME\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Warning'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'PUSH'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'the alert arrives by push'\u001b[39m)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 42 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39malertsFor(\u001b[33mHOME\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Warning'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'SMS'\u001b[39m)\u001b[33m,\u001b[39m \u001b[32m'the alert arrives by SMS'\u001b[39m)\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 43 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39malertsFor(\u001b[33mHOME\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Warning'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m,\u001b[39m \u001b[32m'the alert is in English'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[32m'WARNING alert'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 44 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts:42:89\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:58.311Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Channel options: Push notification, SMS, Voice call"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-002 Kelana Town: river 2.5 m, rain 60 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WARNING for Kelana Town"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "My alerts at 08:01: WARNING Kelana Town / PUSH (08:01) WARNING alert: Kelana Town. Be ready to move."
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-54_AR-07\\test-results\\AR-07-TC-07-001-TC-07-001--5a974-nd-later-alerts-follow-them\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-54_AR-07\\test-results\\AR-07-TC-07-001-TC-07-001--5a974-nd-later-alerts-follow-them\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-54_AR-07\\test-results\\AR-07-TC-07-001-TC-07-001--5a974-nd-later-alerts-follow-them\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-54_AR-07\\test-results\\AR-07-TC-07-001-TC-07-001--5a974-nd-later-alerts-follow-them\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts",
+                        "column": 62,
+                        "line": 40
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "c677555843e9794fd156-1348fb3feb129704b88e",
+              "file": "AR-07/TC-07-001.spec.ts",
+              "line": 24,
+              "column": 3
+            },
+            {
+              "title": "TC-07-001 #3 registration by app, USSD *123# and call centre",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no USSD *123# or call centre agent view, so \"all three registration channels\" cannot be checked (app registration is exercised in TC-07-001 #1)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts",
+                        "line": 47,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:33:06.417Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no USSD *123# or call centre agent view, so \"all three registration channels\" cannot be checked (app registration is exercised in TC-07-001 #1)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts",
+                            "line": 47,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "c677555843e9794fd156-2d0de5ae1f04605b4ba8",
+              "file": "AR-07/TC-07-001.spec.ts",
+              "line": 46,
+              "column": 3
+            },
+            {
+              "title": "TC-07-001 #4 unsubscribe deletes personal details and keeps only anonymised records",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Registered 000-0000001, English, Push notification; locations: Kelana Town, Industrial Park, Student Hostel Zone"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-006 Industrial Park: river 2.5 m, rain 40 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WATCH for Industrial Park"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "My alerts at 08:01: WATCH Industrial Park / PUSH (08:01) WATCH alert: Industrial Park."
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Dashboard: pending [None.]; issued [WATCH Industrial Park | 08:01 | auto]; audit [08:01 Subscriber removed (delivery log retained: 000-0000001) / 08:01 Alert issued: WATCH for Industrial Park (auto) / 08:00 All alerts cleared]"
+                    },
+                    {
+                      "type": "partial observation",
+                      "description": "COULD NOT BE TESTED: the subscriber and audit tables themselves, because only the dashboard audit log is visible. The build has no name field."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8088,
+                      "error": {
+                        "message": "Error: the phone number is deleted from the kept records\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\nExpected substring: not \u001b[32m\"000-0000001\"\u001b[39m\nReceived string: \u001b[31m\"08:01 Subscriber removed (delivery log retained: \u001b[7m000-0000001\u001b[27m)08:01 Alert issued: WATCH for Industrial Park (auto)08:00 All alerts cleared\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - the phone number is deleted from the kept records locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"log\" class=\"mono sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"08:01 Subscriber removed (delivery log retained: 000-0000001)08:01 Alert issued: WATCH for Industrial Park (auto)08:00 All alerts cleared\"\u001b[22m\n",
+                        "stack": "Error: the phone number is deleted from the kept records\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\nExpected substring: not \u001b[32m\"000-0000001\"\u001b[39m\nReceived string: \u001b[31m\"08:01 Subscriber removed (delivery log retained: \u001b[7m000-0000001\u001b[27m)08:01 Alert issued: WATCH for Industrial Park (auto)08:00 All alerts cleared\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - the phone number is deleted from the kept records locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"log\" class=\"mono sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"08:01 Subscriber removed (delivery log retained: 000-0000001)08:01 Alert issued: WATCH for Industrial Park (auto)08:00 All alerts cleared\"\u001b[22m\n\n    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts:65:93",
+                        "location": {
+                          "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts",
+                          "column": 93,
+                          "line": 65
+                        },
+                        "snippet": " \u001b[90m 63 |\u001b[39m     \u001b[90m// TCS: \"personal details (name, phone number, saved locations) are deleted while anonymised delivery records stay for audit (A-10).\"\u001b[39m\n \u001b[90m 64 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mauditLog\u001b[33m,\u001b[39m \u001b[32m'delivery records stay for audit'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[35m/delivery log retained/i\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 65 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mauditLog\u001b[33m,\u001b[39m \u001b[32m'the phone number is deleted from the kept records'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(\u001b[33mPHONE\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 66 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 67 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 68 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts",
+                            "column": 93,
+                            "line": 65
+                          },
+                          "message": "Error: the phone number is deleted from the kept records\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).not.\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\nExpected substring: not \u001b[32m\"000-0000001\"\u001b[39m\nReceived string: \u001b[31m\"08:01 Subscriber removed (delivery log retained: \u001b[7m000-0000001\u001b[27m)08:01 Alert issued: WATCH for Industrial Park (auto)08:00 All alerts cleared\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - the phone number is deleted from the kept records locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('iframe[aria-label=\"Custom embed\"]').contentFrame().locator('#innerFrame').contentFrame().locator('#userHtmlFrame').contentFrame().locator('#log')\u001b[22m\n\u001b[2m    13 × locator resolved to <div id=\"log\" class=\"mono sub\">…</div>\u001b[22m\n\u001b[2m       - unexpected value \"08:01 Subscriber removed (delivery log retained: 000-0000001)08:01 Alert issued: WATCH for Industrial Park (auto)08:00 All alerts cleared\"\u001b[22m\n\n\n \u001b[90m 63 |\u001b[39m     \u001b[90m// TCS: \"personal details (name, phone number, saved locations) are deleted while anonymised delivery records stay for audit (A-10).\"\u001b[39m\n \u001b[90m 64 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mauditLog\u001b[33m,\u001b[39m \u001b[32m'delivery records stay for audit'\u001b[39m)\u001b[33m.\u001b[39mtoContainText(\u001b[35m/delivery log retained/i\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 65 |\u001b[39m     \u001b[36mawait\u001b[39m expect\u001b[33m.\u001b[39msoft(bw\u001b[33m.\u001b[39mauditLog\u001b[33m,\u001b[39m \u001b[32m'the phone number is deleted from the kept records'\u001b[39m)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoContainText(\u001b[33mPHONE\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 66 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 67 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 68 |\u001b[39m\n\u001b[2m    at C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts:65:93\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:33:06.441Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Registered 000-0000001, English, Push notification; locations: Kelana Town, Industrial Park, Student Hostel Zone"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-006 Industrial Park: river 2.5 m, rain 40 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WATCH for Industrial Park"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "My alerts at 08:01: WATCH Industrial Park / PUSH (08:01) WATCH alert: Industrial Park."
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Dashboard: pending [None.]; issued [WATCH Industrial Park | 08:01 | auto]; audit [08:01 Subscriber removed (delivery log retained: 000-0000001) / 08:01 Alert issued: WATCH for Industrial Park (auto) / 08:00 All alerts cleared]"
+                        },
+                        {
+                          "type": "partial observation",
+                          "description": "COULD NOT BE TESTED: the subscriber and audit tables themselves, because only the dashboard audit log is visible. The build has no name field."
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-54_AR-07\\test-results\\AR-07-TC-07-001-TC-07-001--0a987-eps-only-anonymised-records\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-54_AR-07\\test-results\\AR-07-TC-07-001-TC-07-001--0a987-eps-only-anonymised-records\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-54_AR-07\\test-results\\AR-07-TC-07-001-TC-07-001--0a987-eps-only-anonymised-records\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-54_AR-07\\test-results\\AR-07-TC-07-001-TC-07-001--0a987-eps-only-anonymised-records\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-001.spec.ts",
+                        "column": 93,
+                        "line": 65
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "c677555843e9794fd156-c62bfa69c2c7ec4cadb7",
+              "file": "AR-07/TC-07-001.spec.ts",
+              "line": 50,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-07\\TC-07-002.spec.ts",
+      "file": "AR-07/TC-07-002.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-07-002 Verify volunteer flood report submission, 15-minute moderation, EXIF removal and push status updates.",
+          "file": "AR-07/TC-07-002.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-07-002 #3 device ID and GPS EXIF metadata are removed from the stored photo",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the photo is a simulated checkbox; there is no original or stored JPEG to inspect with an EXIF viewer",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-002.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:33:15.343Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the photo is a simulated checkbox; there is no original or stored JPEG to inspect with an EXIF viewer",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-002.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "ab8edea46b2a371fc25d-7c531f3739f533e7c3a6",
+              "file": "AR-07/TC-07-002.spec.ts",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-07\\TC-07-003.spec.ts",
+      "file": "AR-07/TC-07-003.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-07-003 Verify open data CSV downloads, the 500-household privacy rule, the daily update schedule and licence display.",
+          "file": "AR-07/TC-07-003.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-07-003 #2 CSV has no personal identifiers and the 320-household area is merged or withheld",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Open Data Portal and no CSV with the 320-household area was supplied",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-003.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:33:15.376Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Open Data Portal and no CSV with the 320-household area was supplied",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-003.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "cf5fc652c0c638828387-b9637d72768fecb78ea7",
+              "file": "AR-07/TC-07-003.spec.ts",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-07\\TC-07-004.spec.ts",
+      "file": "AR-07/TC-07-004.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-07-004 Verify subscriber data encryption (AES-256, TLS 1.2+) and role-based access control.",
+          "file": "AR-07/TC-07-004.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-07-004 #1 traffic uses TLS 1.2 or higher and stored records use AES-256",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no access to API traffic or database encryption evidence; encryption cannot be inferred from the page",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-004.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:33:15.394Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no access to API traffic or database encryption evidence; encryption cannot be inferred from the page",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-004.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "32723aaef45c63763559-c6163803000fe7d81b41",
+              "file": "AR-07/TC-07-004.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-07-004 #2 Volunteer is denied subscriber phone numbers, SDMU Admin can view them",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no separate authorised accounts; the view buttons are not authenticated roles",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-004.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:33:15.396Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no separate authorised accounts; the view buttons are not authenticated roles",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-004.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "32723aaef45c63763559-62cc7bc145e7679fd428",
+              "file": "AR-07/TC-07-004.spec.ts",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-07\\TC-07-006.spec.ts",
+      "file": "AR-07/TC-07-006.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-07-006 Verify alerts are published in CAP 1.2 format across supported languages and lifecycle events, with the reference number and 24-hour time",
+          "file": "AR-07/TC-07-006.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-07-006 #1 issue, update, cancel and all-clear XML conform to CAP 1.2 in ten languages",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no CAP publishing or XML export",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-006.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:33:15.419Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no CAP publishing or XML export",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-07\\TC-07-006.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "8531d812cbda1130db8d-97d005fbf787e70cbc1d",
+              "file": "AR-07/TC-07-006.spec.ts",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T12:32:54.987Z",
+    "duration": 20466.699,
+    "expected": 1,
+    "skipped": 6,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

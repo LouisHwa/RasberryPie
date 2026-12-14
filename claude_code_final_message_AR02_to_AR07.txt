@@ -1,0 +1,110 @@
+AR-02 to AR-07 are ready for you to run: 148 TPS steps, 148 tests, each step covered exactly once.
+
+| Area | Automated | MANUAL | COULD NOT BE TESTED | Total |
+|---|---|---|---|---|
+| AR-02 | 9 | 0 | 16 | 25 |
+| AR-03 | 12 | 0 | 38 | 50 |
+| AR-04 | 1 | 8 | 17 | 26 |
+| AR-05 | 0 | 0 | 26 | 26 |
+| AR-06 | 0 | 0 | 12 | 12 |
+| AR-07 | 3 | 0 | 6 | 9 |
+| **Total** | **25** | **8** | **115** | **148** |
+
+**Reminder: AR-02 includes the 9-minute real wait in TC-02-007 #4, so it will look stuck; leave it running.** When I ran that test alone, the clock showed 08:22 before and after the wait, so it ended as COULD NOT BE TESTED. Your AR-02 report will probably show 17 skipped, not 16.
+
+## Single-test checks
+I ran 22 of the 25 automated tests one at a time: 9 passed, 12 failed, and TC-02-007 #4 was skipped as above. I haven't run TC-03-014 #1, TC-03-014 #5 or TC-03-015 #1 yet.
+
+The 12 failures differ from the TCS, so I left the assertions as they are:
+- **TC-02-002 #1:** no rejection reason is recorded.
+- **TC-02-003 #6:** Danger is released automatically with only one confirming station.
+- **TC-02-005 #2 and #3:** the area change and the free text are both accepted.
+- **TC-02-007 #1:** no all-clear is proposed after 30 minutes below Watch.
+- **TC-03-013 #2:** tapping a notification opens nothing.
+- **TC-03-014 #3 and TC-03-015 #2:** there is no reference number.
+- **TC-03-015 #4:** an SMS is sent for Watch.
+- **TC-03-016 #6:** a voice call is made for Warning.
+- **TC-07-001 #2:** Push and SMS can't be chosen together.
+- **TC-07-001 #4:** the phone number stays in the audit log after unsubscribing.
+
+## Correction on TC-01-008 #2
+It did have a skip reason, but the reason was wrong, and that was my script's fault. The "Send reading" click was lost, and the script reported it as a missing precondition.
+
+I fixed the shared helper, so lost clicks on the main controls now fail as "SCRIPT/ENVIRONMENT ERROR". The test passed when I re-ran it, but your AR-01 report still shows the old skip. To get a fresh result:
+```
+npx playwright test tests/AR-01/TC-01-008.spec.ts -g "TC-01-008 #2"
+```
+
+## Please check
+1. **Bug ID needed:** I only know BUG-04, so steps blocked by the missing all-clear say `BUG-TBD`. Once you have an ID, replace it in TC-02-007 #2 and #3, TC-02-008 #1 and #2, TC-02-009 #1, TC-03-013 #1 and TC-06-001 #5.
+2. **State names aren't shown:** the dashboard never displays "Cancelled" or "Escalated". TC-02-002 #1 and TC-02-006 #1 check the visible effect and record the state name as a partial observation, so a pass on TC-02-006 #1 is partial.
+3. **Fixed message values can't be set:** TC-03-014 #3 and TC-03-015 #2 can't use the exact times and references from the TCS. They check that the required fields appear on a real Danger message.
+4. **The issue time may be a screen label:** "(08:01)" sits next to "PUSH" or "SMS", so it may not be part of the message. I counted it as the issue time.
+5. **TC-07-002 #3 stays COULD NOT BE TESTED:** there's no stored JPEG to inspect. The dashboard does show "photo with metadata" after a report is submitted, which is worth noting by hand.
+
+## Self-check for AR-05 to AR-07
+AR-02 to AR-04 are in my messages above. CNBT means COULD NOT BE TESTED.
+
+**AR-05:** all CNBT. The build has no Decision Support or water allocation view, so there are no assertions.
+
+| Test (TC ID and TCS step) | TPS Set Up |
+|---|---|
+| TC-05-001 #1 at least 2 options with impact fields | TP-05-001, 4 |
+| TC-05-001 #2 boundary of 2 options | 5 |
+| TC-05-001 #3 only 1 option is flagged | 6 |
+| TC-05-001 #4 flooded in 12 hours | 7 |
+| TC-05-001 #5 flooded after 30 hours | 8 |
+| TC-05-002 #1 TCOV-05-001 Option A, 3 hours ahead | TP-05-002, 5 |
+| TC-05-002 #2 TCOV-05-002 Option B, 45 minutes ahead | 6 |
+| TC-05-002 #3 TCOV-05-003 blank reason | 7 |
+| TC-05-002 #4 TCOV-05-004 Option C | 8 |
+| TC-05-002 #5 TCOV-05-005 no option selected | 9 |
+| TC-05-002 #6 TCOV-05-006 emergency, blank reason | 10 |
+| TC-05-003 #1 119 minutes | TP-05-003, 5 |
+| TC-05-003 #2 120 minutes | 6 |
+| TC-05-004 #1 total 99% | TP-05-004, 4 |
+| TC-05-004 #2 total 100% | 5 |
+| TC-05-004 #3 total 101% | 6 |
+| TC-05-004 #4 Domestic -1% | 7 |
+| TC-05-004 #5 Domestic 0% | 8 |
+| TC-05-005 #1 flow 14% | TP-05-005, 5 |
+| TC-05-005 #2 blank override reason | 6 |
+| TC-05-005 #3 override reason logged | 7 |
+| TC-05-005 #4 flow 15% | 8 |
+| TC-05-006 #1 year 1997 | TP-05-006, 5 |
+| TC-05-006 #2 years 1998 and 2016 | 6 |
+| TC-05-006 #3 years 2009 and 2010 | 7 |
+| TC-05-006 #4 PDF export | 8 |
+
+**AR-06:** all CNBT, so there are no assertions.
+
+| Test (TC ID and TCS step) | TPS Set Up | Reason |
+|---|---|---|
+| TC-06-001 #1 30-day availability | TP-06-001, 4 | no availability metrics |
+| TC-06-001 #2 volunteer is denied | 5 | no logins or flood event control |
+| TC-06-001 #3 officer declares an event | 6 | same |
+| TC-06-001 #4 region failover | 7 | no failover control |
+| TC-06-001 #5 all-clear ends the mode | 8 | no flood event mode; BUG-TBD |
+| TC-06-002 #1 C10 and C11 scale down | TP-06-002, 4 | no cluster monitor; only 8 areas |
+| TC-06-002 #2 C3 and C5 at full capacity | 5 | no cluster monitor |
+| TC-06-002 #3 3.2 m scales up | 6 | no cluster monitor |
+| TC-06-002 #4 C10 timeout | 7 | no cluster monitor or fault injection |
+| TC-06-002 #5 TCOV-06-011 2.7 m scales up | 8 | no cluster monitor |
+| TC-06-003 #1 1,250 SMS and 40 alerts | TP-06-003, 4 | no monthly report |
+| TC-06-003 #2 missing telemetry day | 5 | no monthly report |
+
+**AR-07**
+
+| Test (TC ID and TCS step) | TPS Set Up | Assertion (from the TCS) | Treatment |
+|---|---|---|---|
+| TC-07-001 #1 three locations, Watch push for Work | TP-07-001, 2 | 3 locations saved; one PUSH for Work | Automated |
+| TC-07-001 #2 Push + SMS and English | 3 | both selectable; alert arrives by both, in English | Automated |
+| TC-07-001 #3 app, USSD and call centre | 4 | – | CNBT: no USSD or call centre view |
+| TC-07-001 #4 unsubscribe | 5 | locations gone; records kept without the phone number | Automated |
+| TC-07-002 #3 EXIF removed | TP-07-002, 3 | – | CNBT: no real JPEG |
+| TC-07-003 #2 CSV privacy | TP-07-003, 3 | – | CNBT: no portal or CSV |
+| TC-07-004 #1 TLS and AES-256 | TP-07-004, 4 | – | CNBT: no API or database access |
+| TC-07-004 #2 role-based access | 5 | – | CNBT: no separate accounts |
+| TC-07-006 #1 CAP 1.2 XML | TP-07-006, 3 | – | CNBT: no CAP export |
+
+Run them with `npm run ar02` to `npm run ar07`.

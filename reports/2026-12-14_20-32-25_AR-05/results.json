@@ -1,0 +1,1632 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/AR-05"
+    ],
+    "configFile": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\playwright.config.ts",
+    "rootDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/User/Projects/playwright_software_testing_assignment/reports/2026-12-14_20-32-25_AR-05/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-25_AR-05\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "snapshotDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "chrome",
+          "video": "on",
+          "screenshot": "on",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/2026-12-14_20-32-25_AR-05/html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/2026-12-14_20-32-25_AR-05/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "AR-05\\TC-05-001.spec.ts",
+      "file": "AR-05/TC-05-001.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-05-001 Verify reservoir release proposals show at least 2 options, each with the 24-hour predicted level, flood risk, reserve days and affected households and farmland.",
+          "file": "AR-05/TC-05-001.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-05-001 #1 at least 2 release options with all impact fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-001.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.745Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-001.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d40dcd9d39f441e2f4c2-20cf2d11cc51b43c1a02",
+              "file": "AR-05/TC-05-001.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-05-001 #2 option list at the lower boundary of 2 options",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-001.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.771Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-001.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d40dcd9d39f441e2f4c2-58c7cf37efa2744b7c83",
+              "file": "AR-05/TC-05-001.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-05-001 #3 only 1 release option is flagged as incomplete",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer); no stub to return only 1 option",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-001.spec.ts",
+                        "line": 14,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.774Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer); no stub to return only 1 option",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-001.spec.ts",
+                            "line": 14,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d40dcd9d39f441e2f4c2-d25a9931038fa3ab4f2f",
+              "file": "AR-05/TC-05-001.spec.ts",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "TC-05-001 #4 area flooded in 12 hours is counted as affected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-001.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.779Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-001.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d40dcd9d39f441e2f4c2-4f693af8fe7dadd937f1",
+              "file": "AR-05/TC-05-001.spec.ts",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "TC-05-001 #5 area flooded after 30 hours is not counted as affected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-001.spec.ts",
+                        "line": 22,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.781Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-001.spec.ts",
+                            "line": 22,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d40dcd9d39f441e2f4c2-fefbecbab9cb7695c70b",
+              "file": "AR-05/TC-05-001.spec.ts",
+              "line": 21,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-05\\TC-05-002.spec.ts",
+      "file": "AR-05/TC-05-002.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-05-002 Verify all six rules of the reservoir release decision table for option selection, reason logging and downstream notification.",
+          "file": "AR-05/TC-05-002.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-05-002 #1 TCOV-05-001 Option A, reason entered, 3 hours ahead",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.830Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "56cb14a79a64671443db-cd15d8429f21ed5da4ce",
+              "file": "AR-05/TC-05-002.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-05-002 #2 TCOV-05-002 Option B, urgent reason, 45 minutes ahead",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.832Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "56cb14a79a64671443db-3531615fe179db269d11",
+              "file": "AR-05/TC-05-002.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-05-002 #3 TCOV-05-003 Option A with a blank reason is blocked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                        "line": 14,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.835Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                            "line": 14,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "56cb14a79a64671443db-7ac0be541e20b77afa40",
+              "file": "AR-05/TC-05-002.spec.ts",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "TC-05-002 #4 TCOV-05-004 Option C does not raise the level, no flood-rise notice",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.837Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "56cb14a79a64671443db-105a71580994f65a3823",
+              "file": "AR-05/TC-05-002.spec.ts",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "TC-05-002 #5 TCOV-05-005 no option selected is blocked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                        "line": 22,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.840Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                            "line": 22,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "56cb14a79a64671443db-100c186885a71df38d51",
+              "file": "AR-05/TC-05-002.spec.ts",
+              "line": 21,
+              "column": 3
+            },
+            {
+              "title": "TC-05-002 #6 TCOV-05-006 emergency release with a blank reason is blocked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                        "line": 26,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.842Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-002.spec.ts",
+                            "line": 26,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "56cb14a79a64671443db-7b4668bf5bd542197ad9",
+              "file": "AR-05/TC-05-002.spec.ts",
+              "line": 25,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-05\\TC-05-003.spec.ts",
+      "file": "AR-05/TC-05-003.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-05-003 Verify the 2-hour (120-minute) boundary for downstream release notice and the emergency immediate notice path.",
+          "file": "AR-05/TC-05-003.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-05-003 #1 release in 119 minutes uses the emergency notice path",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer); no release scheduling or downstream notice records",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-003.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.909Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer); no release scheduling or downstream notice records",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-003.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "78b65abd20efb1f949d1-41133ec567c3958cffed",
+              "file": "AR-05/TC-05-003.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-05-003 #2 release in 120 minutes uses the standard notice path",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer); no release scheduling or downstream notice records",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-003.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.912Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no Decision Support view or release options (only Subscriber app, Sensors, SDMU dashboard and Volunteer); no release scheduling or downstream notice records",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-003.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "78b65abd20efb1f949d1-8ac6131d80c4e9e77e86",
+              "file": "AR-05/TC-05-003.spec.ts",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-05\\TC-05-004.spec.ts",
+      "file": "AR-05/TC-05-004.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-05-004 Verify water allocation priority percentages must each be 0% to 100% and total 100%.",
+          "file": "AR-05/TC-05-004.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-05-004 #1 total 99% is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-004.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.937Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-004.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "41d8a7372440deb0e4ba-360985d5d161967acc39",
+              "file": "AR-05/TC-05-004.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-05-004 #2 total 100% is accepted",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-004.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.939Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-004.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "41d8a7372440deb0e4ba-47f9a6918723b120dfc3",
+              "file": "AR-05/TC-05-004.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-05-004 #3 total 101% is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-004.spec.ts",
+                        "line": 14,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.941Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-004.spec.ts",
+                            "line": 14,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "41d8a7372440deb0e4ba-96b7456205e34fdfe05d",
+              "file": "AR-05/TC-05-004.spec.ts",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "TC-05-004 #4 Domestic -1% is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-004.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.943Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-004.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "41d8a7372440deb0e4ba-9e7a47f4a5b1b5543a0e",
+              "file": "AR-05/TC-05-004.spec.ts",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "TC-05-004 #5 Domestic 0% is accepted",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-004.spec.ts",
+                        "line": 22,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.947Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-004.spec.ts",
+                            "line": 22,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "41d8a7372440deb0e4ba-fd8f3d3045e725fd48e4",
+              "file": "AR-05/TC-05-004.spec.ts",
+              "line": 21,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-05\\TC-05-005.spec.ts",
+      "file": "AR-05/TC-05-005.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-05-005 Verify the minimum environmental flow warning at the 15% boundary, and that the planner can continue only after a reason is entered and logged.",
+          "file": "AR-05/TC-05-005.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-05-005 #1 environmental flow 14% shows a warning",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no minimum environmental flow setting",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-005.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.954Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no minimum environmental flow setting",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-005.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fa870a1126274d8601f5-00b19004b5053ac2f60a",
+              "file": "AR-05/TC-05-005.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-05-005 #2 blank override reason is blocked",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no override reason field",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-005.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.956Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no override reason field",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-005.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fa870a1126274d8601f5-4397989eb40930caffc2",
+              "file": "AR-05/TC-05-005.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-05-005 #3 override reason is logged and the simulation runs",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no override reason field",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-005.spec.ts",
+                        "line": 14,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.958Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no override reason field",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-005.spec.ts",
+                            "line": 14,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fa870a1126274d8601f5-464ccc3ab7f0025fb505",
+              "file": "AR-05/TC-05-005.spec.ts",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "TC-05-005 #4 environmental flow 15% runs with no warning",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no minimum environmental flow setting",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-005.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:25.960Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no minimum environmental flow setting",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-005.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fa870a1126274d8601f5-0585b87e7e55a580db35",
+              "file": "AR-05/TC-05-005.spec.ts",
+              "line": 17,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-05\\TC-05-006.spec.ts",
+      "file": "AR-05/TC-05-006.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-05-006 Verify historical dry year comparisons (1998 to present), 2009 to 2010 data gap marking and PDF export.",
+          "file": "AR-05/TC-05-006.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-05-006 #1 year 1997 is rejected or unavailable",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no historical comparison",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-006.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:26.038Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no historical comparison",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-006.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "eb4ba0a0fe3185465ab1-ed1558cb36c615b0c0ca",
+              "file": "AR-05/TC-05-006.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-05-006 #2 years 1998 and 2016 load and compare",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no historical comparison",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-006.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:26.040Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no historical comparison",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-006.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "eb4ba0a0fe3185465ab1-5a2c9bbdf1694a6411a2",
+              "file": "AR-05/TC-05-006.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-05-006 #3 years 2009 and 2010 are marked as incomplete",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no historical comparison",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-006.spec.ts",
+                        "line": 14,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:26.042Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no historical comparison",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-006.spec.ts",
+                            "line": 14,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "eb4ba0a0fe3185465ab1-94f11f7e5c69a89ec82d",
+              "file": "AR-05/TC-05-006.spec.ts",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "TC-05-006 #4 comparison is exported as a PDF",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no PDF export",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-006.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:26.044Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no water allocation view or WRA planner access; no PDF export",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-05\\TC-05-006.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "eb4ba0a0fe3185465ab1-a90577efbf4bef7ab7d2",
+              "file": "AR-05/TC-05-006.spec.ts",
+              "line": 17,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T12:32:25.305Z",
+    "duration": 796.3979999999999,
+    "expected": 0,
+    "skipped": 26,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

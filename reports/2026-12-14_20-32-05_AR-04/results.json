@@ -1,0 +1,1674 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/AR-04"
+    ],
+    "configFile": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\playwright.config.ts",
+    "rootDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/User/Projects/playwright_software_testing_assignment/reports/2026-12-14_20-32-05_AR-04/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-05_AR-04\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "snapshotDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "chrome",
+          "video": "on",
+          "screenshot": "on",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/2026-12-14_20-32-05_AR-04/html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/2026-12-14_20-32-05_AR-04/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "AR-04\\TC-04-001.spec.ts",
+      "file": "AR-04/TC-04-001.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-04-001 Verify alerts in all ten languages keep Malaysian place names intact and use plain language",
+          "file": "AR-04/TC-04-001.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-04-001 #1 subscribers in all ten languages receive the Danger alert",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "MANUAL: a tester reads the alert in each language; the four CR-09 languages also need the dormitory manager/resident fixture",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-001.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:06.041Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "MANUAL: a tester reads the alert in each language; the four CR-09 languages also need the dormitory manager/resident fixture",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-001.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "3e6f553e251c04368422-976626627647acdb1c1a",
+              "file": "AR-04/TC-04-001.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-04-001 #2 place names stay untranslated in all ten languages",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "MANUAL: a tester compares Sungai Kelana, Hulu Kelana and Taman Sri Kelana in each alert",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-001.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:06.066Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "MANUAL: a tester compares Sungai Kelana, Hulu Kelana and Taman Sri Kelana in each alert",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-001.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "3e6f553e251c04368422-7e16372839dc728f218a",
+              "file": "AR-04/TC-04-001.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-04-001 #3 Watch, Warning and Danger templates use plain language",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "MANUAL: a tester judges each template against the plain-language checklist",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-001.spec.ts",
+                        "line": 14,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:06.069Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "MANUAL: a tester judges each template against the plain-language checklist",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-001.spec.ts",
+                            "line": 14,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "3e6f553e251c04368422-699cae7981702912842c",
+              "file": "AR-04/TC-04-001.spec.ts",
+              "line": 13,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-04\\TC-04-002.spec.ts",
+      "file": "AR-04/TC-04-002.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-04-002 Verify alert screens meet WCAG 2.1 Level AA for contrast, screen reader, keyboard use and 200% text scaling",
+          "file": "AR-04/TC-04-002.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-04-002 #1 contrast is at least 4.5:1 and severity is not shown by colour only",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "MANUAL: checked by a tester with Chrome DevTools",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-002.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:06.099Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "MANUAL: checked by a tester with Chrome DevTools",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-002.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "ff7389fdc5ea2bd54497-bbbd4d8cee45b6ba5555",
+              "file": "AR-04/TC-04-002.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-04-002 #2 screen reader announces severity, area and action without keyboard traps",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "MANUAL: checked by a tester with a screen reader and keyboard only",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-002.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:06.101Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "MANUAL: checked by a tester with a screen reader and keyboard only",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-002.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "ff7389fdc5ea2bd54497-16d971a96cd275dbe97c",
+              "file": "AR-04/TC-04-002.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-04-002 #3 text at 200% zoom on a 360 px view reflows without clipping or overlap",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "MANUAL: checked by a tester at 200% zoom; Burmese also needs an authorised fixture",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-002.spec.ts",
+                        "line": 14,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:06.103Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "MANUAL: checked by a tester at 200% zoom; Burmese also needs an authorised fixture",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-002.spec.ts",
+                            "line": 14,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "ff7389fdc5ea2bd54497-bd1ce49968b135b75bdd",
+              "file": "AR-04/TC-04-002.spec.ts",
+              "line": 13,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-04\\TC-04-003.spec.ts",
+      "file": "AR-04/TC-04-003.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-04-003 Verify the alert is sent in the subscriber's profile language, or in Bahasa Malaysia when no language is set, and that dormitory residents get their own, the group main or English language",
+          "file": "AR-04/TC-04-003.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-04-003 #1 Tamil subscriber receives the Warning in Tamil",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "evidence",
+                      "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "Registered 000-0000001, Tamil, Push notification; locations: Taman Sri Kelana"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "08:01 KLN-003 Taman Sri Kelana: river 2.5 m, rain 60 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WARNING for Taman Sri Kelana"
+                    },
+                    {
+                      "type": "evidence",
+                      "description": "My alerts at 08:01: WARNING Taman Sri Kelana / PUSH (08:01) எச்சரிக்கை: Taman Sri Kelana. நகரத் தயாராகுங்கள்."
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2877,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:06.143Z",
+                      "annotations": [
+                        {
+                          "type": "evidence",
+                          "description": "Build BW-0.9.3-RC1, starting clock 08:00"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "Registered 000-0000001, Tamil, Push notification; locations: Taman Sri Kelana"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "08:01 KLN-003 Taman Sri Kelana: river 2.5 m, rain 60 mm/h, rise 0 m/h, forecast 40 mm, working true => Computed level: WARNING for Taman Sri Kelana"
+                        },
+                        {
+                          "type": "evidence",
+                          "description": "My alerts at 08:01: WARNING Taman Sri Kelana / PUSH (08:01) எச்சரிக்கை: Taman Sri Kelana. நகரத் தயாராகுங்கள்."
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-05_AR-04\\test-results\\AR-04-TC-04-003-TC-04-003--d3b00-ceives-the-Warning-in-Tamil\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-05_AR-04\\test-results\\AR-04-TC-04-003-TC-04-003--d3b00-ceives-the-Warning-in-Tamil\\video.webm"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "11f6ea9be394de8c8db7-88302118295976e32ba0",
+              "file": "AR-04/TC-04-003.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-04-003 #2 subscriber with no language set receives Bahasa Malaysia",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the Language list has no blank choice, so a subscriber without a language cannot be registered",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-003.spec.ts",
+                        "line": 24,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.227Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the Language list has no blank choice, so a subscriber without a language cannot be registered",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-003.spec.ts",
+                            "line": 24,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "11f6ea9be394de8c8db7-27a91f03b4bbb2cf0a25",
+              "file": "AR-04/TC-04-003.spec.ts",
+              "line": 23,
+              "column": 3
+            },
+            {
+              "title": "TC-04-003 #3 TCOV-04-018 Bengali and Nepali residents get their own language, manager gets a copy",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no dormitory manager accounts or resident records",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-003.spec.ts",
+                        "line": 28,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.231Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no dormitory manager accounts or resident records",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-003.spec.ts",
+                            "line": 28,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "11f6ea9be394de8c8db7-869cf62dc995500ef662",
+              "file": "AR-04/TC-04-003.spec.ts",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "TC-04-003 #4 TCOV-04-019 resident with no language gets the group main language, or English",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no dormitory manager accounts, resident records or group main language setting",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-003.spec.ts",
+                        "line": 32,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.234Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no dormitory manager accounts, resident records or group main language setting",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-003.spec.ts",
+                            "line": 32,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "11f6ea9be394de8c8db7-05be5a02c031a345f297",
+              "file": "AR-04/TC-04-003.spec.ts",
+              "line": 31,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-04\\TC-04-004.spec.ts",
+      "file": "AR-04/TC-04-004.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-04-004 Verify the official Bahasa Malaysia place name is used only when no official name exists in the selected language.",
+          "file": "AR-04/TC-04-004.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-04-004 #1 Tamil Danger alert shows the official Bahasa Malaysia name for Kampung Hulu Kelana",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "MANUAL: a tester compares the displayed name with the official-name mapping, which needs the approved fixture",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-004.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.279Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "MANUAL: a tester compares the displayed name with the official-name mapping, which needs the approved fixture",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-004.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "2f898e57b393000ee141-3e6247755df93c2cfad6",
+              "file": "AR-04/TC-04-004.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-04-004 #2 Mandarin alert shows the official Mandarin name",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "MANUAL: a tester compares the displayed name with the official-name mapping, which needs the approved fixture",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-004.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.281Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "MANUAL: a tester compares the displayed name with the official-name mapping, which needs the approved fixture",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-004.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "2f898e57b393000ee141-826c2fb0c4b64cf7c1ac",
+              "file": "AR-04/TC-04-004.spec.ts",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-04\\TC-04-005.spec.ts",
+      "file": "AR-04/TC-04-005.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-04-005 Verify only Temuan and Jah Hut templates reviewed by community representatives can be used in alerts.",
+          "file": "AR-04/TC-04-005.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-04-005 #1 reviewed Temuan template is used for a Temuan subscriber",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no template review flag, so the Temuan template cannot be marked as reviewed",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-005.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.311Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no template review flag, so the Temuan template cannot be marked as reviewed",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-005.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "886af1d423c53510ddc4-26ea18198392f0bcafd0",
+              "file": "AR-04/TC-04-005.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-04-005 #2 Jah Hut template marked not reviewed cannot be activated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no template review flag and no template activation control",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-005.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.314Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no template review flag and no template activation control",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-005.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "886af1d423c53510ddc4-012b10ea8b8f8ffb47ce",
+              "file": "AR-04/TC-04-005.spec.ts",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-04\\TC-04-006.spec.ts",
+      "file": "AR-04/TC-04-006.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-04-006 Verify community group alerts, dormitory routing and group access control, LoRa speaker playback and siren software trigger, and accurate no-siren status.",
+          "file": "AR-04/TC-04-006.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-04-006 #1 group with a siren: siren stub is triggered and the head is called",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no community group registration, siren stub or call records",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.345Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no community group registration, siren stub or call records",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fb7d1418e8fc761f8a87-badb6820c8efd92cddf0",
+              "file": "AR-04/TC-04-006.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-04-006 #2 group without a siren: head is called and 3 contacts are alerted",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no community group registration, siren stub or call records; no community contacts",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.347Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no community group registration, siren stub or call records; no community contacts",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fb7d1418e8fc761f8a87-bad07293994566c6f9d5",
+              "file": "AR-04/TC-04-006.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-04-006 #3 group with a siren: the no-siren alert to contacts is not sent",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no community group registration, siren stub or call records; no community contacts",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                        "line": 14,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.350Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no community group registration, siren stub or call records; no community contacts",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                            "line": 14,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fb7d1418e8fc761f8a87-1d0e9af097ff344c48a3",
+              "file": "AR-04/TC-04-006.spec.ts",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "TC-04-006 #4 TCOV-04-020 Watch goes to the dormitory manager only, one message per language",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no dormitory manager accounts, resident records or group languages",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.352Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no dormitory manager accounts, resident records or group languages",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fb7d1418e8fc761f8a87-fcb31ca9b3bad9cfc778",
+              "file": "AR-04/TC-04-006.spec.ts",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "TC-04-006 #5 TCOV-04-021 resident without a phone: manager gets the Warning in every group language",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no dormitory manager accounts, resident records or group languages",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                        "line": 22,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.354Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no dormitory manager accounts, resident records or group languages",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                            "line": 22,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fb7d1418e8fc761f8a87-b89a3d69f190a3d25d52",
+              "file": "AR-04/TC-04-006.spec.ts",
+              "line": 21,
+              "column": 3
+            },
+            {
+              "title": "TC-04-006 #6 TCOV-04-022 pilot settlement with a siren plays the spoken Temuan message",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no siren simulator, no spoken message and no voice alert log",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                        "line": 26,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.356Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no siren simulator, no spoken message and no voice alert log",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                            "line": 26,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fb7d1418e8fc761f8a87-9c568508486127e7187e",
+              "file": "AR-04/TC-04-006.spec.ts",
+              "line": 25,
+              "column": 3
+            },
+            {
+              "title": "TC-04-006 #7 TCOV-04-023 pilot settlement without a siren shows \"No siren installed\"",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the upper-basin pilot settlement is not in the area list, and there is no siren status or speaker output",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                        "line": 30,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.359Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the upper-basin pilot settlement is not in the area list, and there is no siren status or speaker output",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                            "line": 30,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fb7d1418e8fc761f8a87-fa32ddd8ed3fd64dd53e",
+              "file": "AR-04/TC-04-006.spec.ts",
+              "line": 29,
+              "column": 3
+            },
+            {
+              "title": "TC-04-006 #8 TCOV-04-026 manager of Dormitory A cannot view or edit Dormitory B",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no dormitory manager accounts, resident records or group languages",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                        "line": 34,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.361Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no dormitory manager accounts, resident records or group languages",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-006.spec.ts",
+                            "line": 34,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "fb7d1418e8fc761f8a87-8661f10d56fb428bd41d",
+              "file": "AR-04/TC-04-006.spec.ts",
+              "line": 33,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-04\\TC-04-007.spec.ts",
+      "file": "AR-04/TC-04-007.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-04-007 Verify unanswered calls to the community head are retried and then passed to the backup contact, and the pilot’s 3-minute acknowledgement repeat with officer notice",
+          "file": "AR-04/TC-04-007.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-04-007 #1 head does not answer: retries at 1-minute intervals, then the backup is called",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no community head or backup contact registration and no call records; 1-minute intervals cannot be set",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-007.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.491Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no community head or backup contact registration and no call records; 1-minute intervals cannot be set",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-007.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "2381785754202382dd52-1265cca0b1e06248c18e",
+              "file": "AR-04/TC-04-007.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-04-007 #2 head answers the first call: the backup is not called",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no community head or backup contact registration and no call records",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-007.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.493Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no community head or backup contact registration and no call records",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-007.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "2381785754202382dd52-322a8517d3a8c691ed12",
+              "file": "AR-04/TC-04-007.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-04-007 #3 TCOV-04-024 head acknowledges at 2 minutes and the alert is not repeated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no community head or backup contact registration and no call records; no acknowledgement control and 2 minutes cannot be set",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-007.spec.ts",
+                        "line": 14,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.495Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no community head or backup contact registration and no call records; no acknowledgement control and 2 minutes cannot be set",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-007.spec.ts",
+                            "line": 14,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "2381785754202382dd52-18cfe8182521882406a1",
+              "file": "AR-04/TC-04-007.spec.ts",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "TC-04-007 #4 TCOV-04-025 no acknowledgement at 3 minutes: alert repeats and an officer is notified",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no community head or backup contact registration and no call records; no acknowledgement control and 3 minutes cannot be set",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-007.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:09.499Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no community head or backup contact registration and no call records; no acknowledgement control and 3 minutes cannot be set",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-04\\TC-04-007.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "2381785754202382dd52-ed278578a9d07be0a01f",
+              "file": "AR-04/TC-04-007.spec.ts",
+              "line": 17,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T12:32:05.597Z",
+    "duration": 4097.082,
+    "expected": 1,
+    "skipped": 25,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

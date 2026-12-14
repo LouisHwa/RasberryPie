@@ -1,0 +1,825 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/AR-06"
+    ],
+    "configFile": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\playwright.config.ts",
+    "rootDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/User/Projects/playwright_software_testing_assignment/reports/2026-12-14_20-32-47_AR-06/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/User/Projects/playwright_software_testing_assignment/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\reports\\2026-12-14_20-32-47_AR-06\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "snapshotDir": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "chrome",
+          "video": "on",
+          "screenshot": "on",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/2026-12-14_20-32-47_AR-06/html",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/2026-12-14_20-32-47_AR-06/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "AR-06\\TC-06-001.spec.ts",
+      "file": "AR-06/TC-06-001.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-06-001 Verify normal 99.9% availability, authorised flood event mode (99.99%), regional failover and all-clear exit.",
+          "file": "AR-06/TC-06-001.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-06-001 #1 30-day availability is at least 99.9%",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no availability metrics",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-001.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.128Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no availability metrics",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-001.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "24bb3d75e13debd375cc-0e1a94559757de525b1c",
+              "file": "AR-06/TC-06-001.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-06-001 #2 volunteer account cannot declare a flood event",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no login or user roles and no flood event control (view buttons are not authenticated roles)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-001.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.154Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no login or user roles and no flood event control (view buttons are not authenticated roles)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-001.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "24bb3d75e13debd375cc-197616b282a3603887a9",
+              "file": "AR-06/TC-06-001.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-06-001 #3 SDMU officer declares a flood event and 99.99% mode starts",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no officer account and no flood event control",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-001.spec.ts",
+                        "line": 14,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.158Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no officer account and no flood event control",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-001.spec.ts",
+                            "line": 14,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "24bb3d75e13debd375cc-bbc15e73d6de470f4256",
+              "file": "AR-06/TC-06-001.spec.ts",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "TC-06-001 #4 primary region failure fails over to the standby region",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no region failover control or metrics",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-001.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.160Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no region failover control or metrics",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-001.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "24bb3d75e13debd375cc-ff9be8054cf8182e7673",
+              "file": "AR-06/TC-06-001.spec.ts",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "TC-06-001 #5 approved all-clear ends flood event mode",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no flood event mode; also blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1)",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-001.spec.ts",
+                        "line": 22,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.162Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no flood event mode; also blocked by BUG-TBD (no all-clear is ever proposed, see TC-02-007 #1)",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-001.spec.ts",
+                            "line": 22,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "24bb3d75e13debd375cc-c3aa6d9e44f6fc140ed9",
+              "file": "AR-06/TC-06-001.spec.ts",
+              "line": 21,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-06\\TC-06-002.spec.ts",
+      "file": "AR-06/TC-06-002.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-06-002 Verify low-risk scale-down excludes C3 and C5, scales back up on Watch or a flood event, and protects alerting if scale-up fails, including the interim Watch threshold (CR-09-B)",
+          "file": "AR-06/TC-06-002.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-06-002 #1 only C10 and C11 scale down after 30 minutes of low risk",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no cluster monitor for C3, C5, C10 and C11, and only 8 of the 48 areas exist in the build",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-002.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.208Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no cluster monitor for C3, C5, C10 and C11, and only 8 of the 48 areas exist in the build",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-002.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d10fb9e49f743f9f01da-d857031946a422514766",
+              "file": "AR-06/TC-06-002.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-06-002 #2 C3 and C5 stay at full capacity for 2 hours",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no cluster monitor for C3, C5, C10 and C11",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-002.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.211Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no cluster monitor for C3, C5, C10 and C11",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-002.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d10fb9e49f743f9f01da-9e4e2b7bd1476ab142a1",
+              "file": "AR-06/TC-06-002.spec.ts",
+              "line": 9,
+              "column": 3
+            },
+            {
+              "title": "TC-06-002 #3 Watch reading of 3.2 m scales services back up",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no cluster monitor for C3, C5, C10 and C11; scale-up cannot be inferred from the alert level alone",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-002.spec.ts",
+                        "line": 14,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.214Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no cluster monitor for C3, C5, C10 and C11; scale-up cannot be inferred from the alert level alone",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-002.spec.ts",
+                            "line": 14,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d10fb9e49f743f9f01da-25f17fc48cc48030e2c2",
+              "file": "AR-06/TC-06-002.spec.ts",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "TC-06-002 #4 C10 scale-up timeout does not delay the Danger alert",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no cluster monitor for C3, C5, C10 and C11 and no fault injection",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-002.spec.ts",
+                        "line": 18,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.219Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no cluster monitor for C3, C5, C10 and C11 and no fault injection",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-002.spec.ts",
+                            "line": 18,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d10fb9e49f743f9f01da-c81612c443ca37988314",
+              "file": "AR-06/TC-06-002.spec.ts",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "TC-06-002 #5 TCOV-06-011 Taman Sri Kelana at 2.7 m scales services back up",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: no cluster monitor for C3, C5, C10 and C11; scale-up cannot be inferred from the alert level alone",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-002.spec.ts",
+                        "line": 22,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.221Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: no cluster monitor for C3, C5, C10 and C11; scale-up cannot be inferred from the alert level alone",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-002.spec.ts",
+                            "line": 22,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "d10fb9e49f743f9f01da-41c1eb35c18225c4c7e4",
+              "file": "AR-06/TC-06-002.spec.ts",
+              "line": 21,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AR-06\\TC-06-003.spec.ts",
+      "file": "AR-06/TC-06-003.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-06-003 Verify the monthly report gives accurate energy use and SMS volumes and alerts issued and flags telemetry gaps",
+          "file": "AR-06/TC-06-003.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-06-003 #1 monthly report shows 1,250 SMS, 40 alerts and energy totals",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no monthly report, SMS counter or energy telemetry",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-003.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.282Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no monthly report, SMS counter or energy telemetry",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-003.spec.ts",
+                            "line": 6,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "0d5afef82c7f232142b3-93ebe0cdba9b149ed8e2",
+              "file": "AR-06/TC-06-003.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-06-003 #2 one missing day of energy telemetry is flagged",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "COULD NOT BE TESTED: the build has no monthly report or energy telemetry to remove a day from",
+                      "location": {
+                        "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-003.spec.ts",
+                        "line": 10,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T12:32:48.285Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "COULD NOT BE TESTED: the build has no monthly report or energy telemetry to remove a day from",
+                          "location": {
+                            "file": "C:\\Users\\User\\Projects\\playwright_software_testing_assignment\\tests\\AR-06\\TC-06-003.spec.ts",
+                            "line": 10,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "0d5afef82c7f232142b3-3de14596c8642bbee848",
+              "file": "AR-06/TC-06-003.spec.ts",
+              "line": 9,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T12:32:47.715Z",
+    "duration": 624.4789999999998,
+    "expected": 0,
+    "skipped": 12,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
